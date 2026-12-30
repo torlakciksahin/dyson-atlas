@@ -1,0 +1,14 @@
+test,known dusty stars,"known dusty stars, number",control stars,"control stars, number",unexplained stars,"unexplained stars, number"
+one temperature fails,24,37,0,50,15,26
+unclassified,6,37,0,50,0,26
+12 micron residual above 3 in units of the error,5,37,0,50,0,26
+"12 micron light above 3 sigma, both pipelines, both error treatments",8,37,0,50,0,26
+12 micron light above 3 sigma in at least one of these versions,10,37,0,50,0,26
+a galaxy fits better,3,37,0,50,0,26
+weak signs of gas together below 0.001,1,37,0,50,0,26
+not a dwarf,4,37,3,50,0,26
+infrared varies (p < 0.01),24,37,1,50,11,26
+status natural origin,12,37,0,50,0,26
+status ambiguous,24,37,3,50,0,26
+status ambiguous only because of the chance alignment,15,37,0,50,0,26
+status unexplained,1,37,47,50,26,26

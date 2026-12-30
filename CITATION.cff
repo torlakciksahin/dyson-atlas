@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code or its results in a publication, please cite the paper."
+title: "Dyson Atlas: code and data of the search for partial Dyson spheres"
+type: software
+version: 1.0.0
+authors:
+  - family-names: "Torlakcik"
+    given-names: "Sahin"
+license:
+  - MIT
+  - CC-BY-4.0
+repository-code: "https://github.com/torlakciksahin/dyson-atlas"
+preferred-citation:
+  type: article
+  title: "Dyson Atlas I. A search for partial Dyson spheres among 48 million Gaia DR4 stars"
+  authors:
+    - family-names: "Torlakcik"
+      given-names: "Sahin"
+  year: 2026
+  status: in-preparation

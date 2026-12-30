@@ -1,0 +1,7 @@
+star,wavelength_um,flux_mjy,error_mjy,predicted_mjy,first_sigma,second_sigma,used,remark
+J150254,10.7,15.792,2.2751,15.558,0.09755,,True,
+J0325,10.7,45.252,5.8001,16.622,4.8999,4.88,True,
+J165502,10.7,22.5,3.8184,8.6575,3.5824,3.54,True,corrected for thin cloud
+J165502,10.7,18.3,3.1084,8.6575,3.0472,2.99,False,"as measured, without the correction for thin cloud"
+J144944,11.7,12.35,1.9069,9.3037,1.5319,1.37,True,
+J033348,10.7,18.58,2.5014,9.8654,3.4206,3.3,True,

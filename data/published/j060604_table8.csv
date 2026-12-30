@@ -1,0 +1,10 @@
+model,chi2,chi2_infrared,fitted,g_semi_amplitude_percent,near_infrared_semi_amplitude_percent,chi2_grey_light,infrared_minus_sinusoid,infrared_minus_sinusoid_with_scatter
+sinusoid,1689.79,1605.98,14,0.7904,0.9721,0.66,0.0,0.0
+eccentric orbits,1709.03,1624.77,13,0.759,1.1916,1.77,18.79,17.38
+"debris grains, bunch put in",1695.56,1606.67,14,0.714,1.6902,6.58,0.69,-0.97
+"debris held by a planet, same period",1717.87,1630.02,17,0.7419,1.6986,5.66,24.04,6.18
+"debris held by a planet, 2:1 resonance",1693.38,1608.38,17,0.7033,1.4314,4.91,2.4,-1.7
+star-facing collectors,1686.77,1602.98,14,0.7896,0.9732,0.67,-3.0,-3.14
+"precessing ring, flat faces",1672.97,1590.15,14,0.7865,1.0592,0.84,-15.83,-15.75
+"precessing ring, rising faces",1686.17,1601.73,14,0.8093,1.0483,0.57,-4.25,-4.1
+"eccentric orbits, steady cool component",1692.83,1608.89,15,0.7702,0.9684,1.01,2.91,3.55

@@ -1,0 +1,117 @@
+source_id,name,step,reason
+5875075460614851840,Gaia DR4 5875075460614851840,B,"radius 4.6 and 2.6 times a dwarf, M_G 1.13; published planetary nebula or symbiotic star DeGaPe 62; H alpha 63 sigma_c"
+532062099118010752,J013141.48+683232.0,B,not a dwarf: M_G 1.17 (limit 1.5)
+329689111344911104,J020624.12+353843.5,B,not a dwarf: radius 5.0 (K) and 4.8 (J) times that of a dwarf (limit 2)
+518634863117274112,J021130.90+661247.1,B,not a dwarf: M_G 0.87 (limit 1.5)
+451772633320195072,J022206.63+504001.3,B,not a dwarf: radius 6.5 (K) and 4.1 (J) times that of a dwarf (limit 2)
+445888906082491904,J031336.51+515246.2,B,not a dwarf: radius 3.4 (K) and 2.3 (J) times that of a dwarf (limit 2)
+216714433326143232,J034536.85+322556.8,B,"not a dwarf by the rule: radius 2.6 from K, but 1.7 from J (limit 2); hot dust or collectors can add light at K"
+3404279868673523328,J053823.09+230218.3,B,not a dwarf: radius 10.1 (K) and 7.5 (J) times that of a dwarf (limit 2)
+3319311568581916160,J055049.75+031030.2,B,not a dwarf: radius 3.0 (K) and 2.2 (J) times that of a dwarf (limit 2)
+3319849745162568320,J055416.96+043503.5,B,not a dwarf: radius 2.7 (K) and 2.1 (J) times that of a dwarf (limit 2)
+3316731461468242176,J055650.53+034613.4,B,not a dwarf: the 9751 K of Gaia (extinction 7.2) contradicts the 3D map (1.2) and the TiO bands of its own prism spectrum; with 3400 K the radius is 8 (K) and 6 (J) times that of a dwarf
+3349703513085371008,J055751.15+163551.0,B,radius 2.42 and 2.76 times a dwarf; member of the cluster UBC 77
+3130212404877161344,J063757.61+035028.3,B,not a dwarf: radius 5.8 (K) and 3.8 (J) times that of a dwarf (limit 2)
+3326710663360978816,J064051.54+094324.2,B,not a dwarf: radius 2.8 (K) and 2.1 (J) times that of a dwarf (limit 2)
+5521234030149342848,J080849.93-431331.7,B,not a dwarf: radius 4.1 (K) and 2.9 (J) times that of a dwarf (limit 2)
+5546240944654796800,J081525.93-345824.5,B,"not a dwarf by the rule: radius 2.0 from K, but 1.3 from J (limit 2); hot dust or collectors can add light at K"
+5529517819468514304,J083417.18-384116.4,B,"not a dwarf by the rule: radius 3.7 from K, but 2.0 from J (limit 2); hot dust or collectors can add light at K"
+5331836245944983808,J085942.18-433604.1,B,not a dwarf: radius 5.1 (K) and 2.5 (J) times that of a dwarf (limit 2)
+5252407762179739520,J100954.52-641336.6,B,not a dwarf: radius 6.5 (K) and 3.6 (J) times that of a dwarf (limit 2)
+5337169083542996736,J110649.64-613023.8,B,not a dwarf: radius 7.9 (K) and 5.3 (J) times that of a dwarf (limit 2)
+6063266427711043456,J130905.84-574647.2,B,not a dwarf: radius 3.3 (K) and 2.1 (J) times that of a dwarf (limit 2)
+6087174449032917760,J132331.47-450947.6,B,not a dwarf: radius 4.8 (K) and 2.9 (J) times that of a dwarf (limit 2)
+5865797128664363904,J134110.66-611545.9,B,"not a dwarf by the rule: radius 2.2 from K, but 1.3 from J (limit 2); hot dust or collectors can add light at K"
+5854633988941303040,J142002.53-610610.7,B,not a dwarf: radius 16.1 (K) and 2.0 (J) times that of a dwarf (limit 2)
+5875672907780017536,J152950.19-604800.0,B,"not a dwarf by the rule: radius 2.1 from K, but 1.0 from J (limit 2); hot dust or collectors can add light at K"
+6009182309712770560,J154159.16-382125.1,B,not a dwarf: radius 2.9 (K) and 2.7 (J) times that of a dwarf (limit 2)
+4126621586069557760,J165001.68-220147.1,B,not a dwarf: radius 3.7 (K) and 2.9 (J) times that of a dwarf (limit 2)
+5971405632857006464,J165558.44-371253.1,B,"not a dwarf by the rule: radius 2.3 from K, but 1.9 from J (limit 2); hot dust or collectors can add light at K"
+5913875954618933248,J171659.19-610500.0,B,not a dwarf: radius 7.0 (K) and 4.6 (J) times that of a dwarf (limit 2)
+5978705565391882496,J171905.77-343142.7,B,not a dwarf: radius 55.5 (K) and 29.5 (J) times that of a dwarf (limit 2)
+5979112281592444416,J172026.00-335036.9,B,not a dwarf: radius 4.1 (K) and 2.3 (J) times that of a dwarf (limit 2)
+5950994466432095360,J172036.80-471656.3,B,"not a dwarf by the rule: radius 2.6 from K, but 1.7 from J (limit 2); hot dust or collectors can add light at K"
+5953396216525872640,J172240.44-432118.3,B,not a dwarf: radius 5.0 (K) and 3.5 (J) times that of a dwarf (limit 2)
+5953396216525872512,J172240.45-432118.2,B,not a dwarf: radius 6.3 (K) and 4.6 (J) times that of a dwarf (limit 2)
+4054775377452352640,J172815.32-322536.7,B,not a dwarf: radius 6.5 (K) and 3.5 (J) times that of a dwarf (limit 2)
+4039910834964943360,J175237.27-372114.3,B,not a dwarf: the 30763 K of Gaia (extinction 7.9) contradicts the 3D map (1.1) and the strong TiO bands of its own prism spectrum; with 3400 K the radius is 30 (K) and 19 (J) times that of a dwarf
+6719682806573726976,J180301.23-464148.9,B,"not a dwarf by the rule: radius 2.1 from K, but 1.1 from J (limit 2); hot dust or collectors can add light at K"
+4036296980731838080,J180510.03-374847.5,B,"radius 5.7 and 24 times a dwarf: a semiregular red giant, period 411 d"
+4096416180586189824,J181924.16-180303.7,B,not a dwarf: M_G 1.10 (limit 1.5)
+4097772157611947264,J182309.73-161854.0,B,"not a dwarf by the rule: radius 3.4 from K, but 2.0 from J (limit 2); hot dust or collectors can add light at K"
+4104064108594966272,J183021.07-145239.8,B,not a dwarf: radius 3.9 (K) and 2.1 (J) times that of a dwarf (limit 2)
+4504884136147208064,J184124.71+113530.5,B,not a dwarf: radius 3.7 (K) and 2.5 (J) times that of a dwarf (limit 2)
+4513541072253391488,J190813.26+165502.1,B,"not a dwarf by the rule: radius 2.7 from K, but 2.0 from J (limit 2); hot dust or collectors can add light at K"
+2026938415816930176,J195101.17+254345.8,B,not a dwarf: M_G 1.26 (limit 1.5)
+4248425488501454848,J195437.23+050005.1,B,not a dwarf: radius 5.4 (K) and 4.1 (J) times that of a dwarf (limit 2)
+1823174039068377216,J195554.28+193235.5,B,"not a dwarf by the rule: radius 2.1 from K, but 1.1 from J (limit 2); hot dust or collectors can add light at K"
+2068487452694350208,J202438.41+420425.0,B,"not a dwarf by the rule: radius 2.4 from K, but 1.0 from J (limit 2); hot dust or collectors can add light at K"
+2070832058171292800,J202701.62+443604.7,B,not a dwarf: radius 2.4 (K) and 2.4 (J) times that of a dwarf (limit 2)
+2064750758129414144,J203358.89+404708.6,B,"not a dwarf by the rule: radius 2.4 from K, but 1.1 from J (limit 2); hot dust or collectors can add light at K"
+2162983570794918912,J205317.06+443834.3,B,"not a dwarf by the rule: radius 2.8 from K, but 1.5 from J (limit 2); hot dust or collectors can add light at K"
+1848805991537033728,J213205.36+275101.7,B,not a dwarf: radius 2.4 (K) and 2.1 (J) times that of a dwarf (limit 2)
+1981351568526504448,J215619.73+524704.2,B,"not a dwarf by the rule: radius 2.9 from K, but 1.4 from J (limit 2); hot dust or collectors can add light at K"
+1828410012185208960,Gaia DR4 1828410012185208960,C,"H alpha emission in narrow-band photometry, 6.2 sigma_c; member of HSC_492 (65 Myr)"
+2917199000712697088,Gaia DR4 2917199000712697088,C,"calcium triplet emission, 7.1 sigma, three lines at one velocity (chance below 1 in 3000)"
+3101627507740492288,Gaia DR4 3101627507740492288,C,"H alpha emission in narrow-band photometry, 7.6 sigma_c, 0.46 mag; lies on a dense gas core (ALMA)"
+3344472311637324672,Gaia DR4 3344472311637324672,C,LAMOST spectrum: strong double H alpha emission; also 6.4 sigma_c in narrow-band photometry
+4684860789306358272,Gaia DR4 4684860789306358272,C,the infrared light belongs to a giant of the Small Magellanic Cloud 0.7 arcsec away (period 513 d)
+506105034770072064,Gaia DR4 506105034770072064,C,"published Herbig star (LAMOST spectrum: A5 with an H alpha emission core); 3.29 micron hydrocarbon band 8.3 sigma, 6.6 without the highest visit"
+5528623847790793856,Gaia DR4 5528623847790793856,C,member of the young cluster Pismis 5 (P 1.0)
+6063390736911434880,Gaia DR4 6063390736911434880,C,"young group: matches Theia_1934 (15.7 Myr), confirmed by co-moving stars and raised low-mass stars"
+444246132630860032,J034929.33+532910.6,C,"hydrogen emission: IPHAS H alpha emitter, r-Ha 0.513+-0.002 at r-i 0.906 (Witham+ 2008 J/MNRAS/384/1277)"
+475373994007762816,J041854.03+620939.0,C,in the young cluster NGC 1502
+252358057681623424,J043542.54+430310.0,C,"H alpha filled in: IGAPS photometry (r-Ha 0.33 at r-i 0.44, two exposures) lies 0.22 mag, 9.3 sigma_c above 118 control stars of the same field at the Gaia temperature (8962 K) and 0.13 mag, 6.0 sigma_c, at the temperature that belongs to the map extinction (6848 K); Gaia DR4 H alpha width -0.18+-0.08 nm, 6.3 and 3.4 sigma_c"
+186519507567165056,J050809.25+370215.6,C,"member of a young co-moving group found with Gaia DR4: 97 stars within 1.5 km/s where 11 are expected; its low-mass stars lie 1.20 mag above the main sequence (field 0.51, chance 9e-17); chance of a match 0.0023; moves with HSC_1341 (49 Myr, upper limit 79; 0.4 km/s) and HSC_1308 (55 Myr, upper limit 87; 0.8 km/s, 28 pc)"
+184067149961942656,J051953.14+363841.4,C,"Gaia DR4 H alpha width -3.18+-0.60 nm: 5.9 sigma_c (Gaia temperature), 4.3 (3D-map temperature), 5.5 (same colour) below control stars; net emission"
+3237759725996448128,J052617.33+055817.0,C,"3.29 micron hydrocarbon band 19+-1 % (12.5 sigma, 9.4 without the highest visit)"
+3340984488954578048,J053236.39+122619.4,C,"published T Tauri star V461 Ori = Haro 6-67, M2.8 (SIMBAD 2022MNRAS.513.5727B), Collinder 69"
+3441661923985740160,J054106.72+272647.3,C,LAMOST spectrum: net H alpha emission
+3319196394738743168,J055011.97+025618.4,C,"same WISE source as its close companion, which has a measured cause; judged as one system"
+3319196394738743296,J055011.99+025618.4,C,"published T Tauri star CVSO 1964, M0e, H alpha -24.5 A, lithium 0.32 A (J/AJ/157/85)"
+2998817776057017088,J055350.88-111104.8,C,published member of the Mon R2 young group; 13 co-moving stars where 2.7 are expected; low-mass stars raised by 1.7 mag
+2993153951148830336,J060917.01-150808.5,C,"10 micron silicate: published VISIR photometry 20.3+-1.3, 28.6+-1.6, 20.5+-1.5 mJy at 8.9, 10.6, 12.4 micron (Moor et al. 2024, MNRAS, table 5; they call the feature likely) lies 3.9 sigma above every sum of black bodies (3.7 with the measured scatter of the star, 3.4 with 10 %, 2.6 with 20 % change between the two nights)"
+3344007355659259008,J061023.31+123940.9,C,"LAMOST spectrum 203705028: inverse P Cygni profile at H alpha (emission to 1.16, equivalent width 0.38 A where 1.9 A is normal) and lithium 0.22+-0.02 A: gas falls on the star"
+3328012656928750976,J063054.75+111356.0,C,"Gaia DR4 H alpha width -0.24+-0.03 nm: 15.7 sigma_c (Gaia temperature), 10.9 (3D-map temperature), 6.0 (same colour) below control stars; Gaia DR4 RVS spectrum: calcium triplet in emission, 30 sigma (the three calcium lines stand 1.0-1.5 above the continuum; strongest of 10 members 3.4)"
+3130548507540094080,J063248.53+042417.1,C,"published member of Collinder 107 (J/A+A/618/A93), 15 Myr, confirmed by our search for co-moving stars; moves with Collinder_107 (15 Myr, upper limit 26); chance 0.004"
+3326713102903638912,J064105.77+094817.5,C,"published classical T Tauri star LX Mon, NGC 2264 (spectroscopy, 2005AJ....129..829D); Gaia DR4 RVS spectrum: calcium triplet in emission, 11 sigma (0.2-0.4 above the continuum; strongest of 10 members 3.4)"
+5579354352223029376,J064909.49-345103.5,C,H alpha of a gas disc
+5538582674366534016,J074940.43-375832.2,C,"Gaia DR4 H alpha width -0.14+-0.04 nm: 7.8 sigma_c (Gaia temperature), 7.4 (3D-map temperature), 6.3 (same colour) below control stars"
+5276198071364460288,J081937.74-650005.8,C,public SDSS spectrum (2023): H alpha emission -4.5 A
+5529382678312344704,J082940.25-393651.7,C,"hydrogen emission: H alpha emission star Wray 15-222 (Wray 1966 III/277; spectral type ""em"" in Skiff B/mk), young population of Vela-Puppis p 0.76 (Cantat-Gaudin+ 2019 J/A+A/626/A17), Herschel 1.45 Jy at 70 micron"
+5521603088104034560,J084016.59-463504.1,C,"member of NGC 2645 (26 Myr) and Pismis 8 (32 Myr), P 1.00; 3.29 micron band 8.6 sigma, 7.8 without the highest visit"
+5525250855352503680,J084452.65-411442.7,C,H alpha absorption filled in by emission; member of the young cluster Collinder 197
+5259784424352885888,J100814.00-563057.5,C,H alpha absorption filled in by emission
+3757613221654916736,J104759.23-112021.6,C,"Gaia DR4 H alpha width -0.11+-0.04 nm: 6.7 sigma_c (Gaia temperature), 6.8 (3D-map temperature), 4.7 (same colour) below control stars"
+5873531711922525568,J151442.62-625342.9,C,member of the young cluster FSR 1694 / ASCC 79 (5.6 Myr) and of a published young group
+6032502637791980416,J163942.70-281214.2,C,"published member of Upper Scorpius, M4.5 (spectroscopy, 2018AJ....156...75E/76L)"
+5979736701243164928,J170907.40-332950.8,C,"published member of the open cluster Gulliver 29 (J/A+A/618/A93, p 0.7) and of a group of 8 Myr by our search for co-moving stars; moves with HSC_2911 (8 Myr, upper limit 13); chance 0.004"
+4304478896217261568,J194843.24+114243.7,C,"member of a compact group found in this work (not in published lists): 15 stars with the same motion and parallax within 0.25 deg where 16 neighbouring fields have 0.6 on average (largest 3); chance for this star 0.003; its five faint members lie 0.9-1.5 mag above the main sequence, more than a pair of equal stars could, so it is still contracting and well below 100 Myr"
+4304474158890801024,J194856.32+113750.7,C,"member of a compact group found in this work (not in published lists): 15 stars with the same motion and parallax within 0.25 deg where 16 neighbouring fields have 0.6 on average (largest 3); chance for this star 0.002; its five faint members lie 0.9-1.5 mag above the main sequence, more than a pair of equal stars could, so it is still contracting and well below 100 Myr"
+1827993851376335488,J195041.24+224543.6,C,H alpha absorption filled in by emission
+6808071240643214976,J210430.09-221541.1,C,"H alpha emission in S-PLUS narrow-band photometry (0.138 mag, 7.7 sigma_c; published list J/A+A/695/A104) and in the Gaia prism spectra; its fades redden like dust (slope 1.35 +- 0.02)"
+2062637943458628992,J201414.62+412749.2,D,no point source at 12 or 22 micron at the star; only structured nebula there; measured 12 micron position 11.9 arcsec away (95 % limit 8.0)
+2081226360059803648,J201912.72+432838.1,D,"no point source at 12 or 22 micron, only nebula"
+2069310196635233280,J202730.57+441228.3,D,no point source at 12 or 22 micron at the star; only structured nebula there
+2064117817389031168,J203032.89+384419.6,D,"no point source at 12 or 22 micron, only nebula"
+2063888917112270080,J203236.54+380738.2,D,"no point source at 12 or 22 micron, only nebula"
+2179248577594148096,J213541.06+582500.2,D,no point source at 12 or 22 micron at the star; only structured nebula there; measured 12 micron position 10.0 arcsec away (95 % limit 8.0)
+2206675448465029632,J223200.88+654920.5,D,no point source at 12 or 22 micron at the star; only structured nebula there
+5527222245344603008,J082447.71-420014.7,E,chance product 12.7 (limit 0.1): bright nebula
+5521878481405121408,J083659.07-455209.9,E,red sources around the star are too dense to exclude a chance alignment
+5327931983242555136,J084935.86-494920.1,E,red sources around the star are too dense to exclude a chance alignment
+5339345051419565568,J111658.03-585909.2,E,expected chance sources 69.98 x radio factor = 23.328 (limit 0.1; local count 86 red sources)
+4096125810830680832,J182101.51-184018.1,E,expected chance sources 124.44 x radio factor = 8.028 (limit 0.1; local count 266 red sources)
+2067753219445615875,J203348.64+404748.9,E,expected chance sources 542.73 x radio factor = 135.057 (limit 0.1; local count 1257 red sources)
+250908179796841856,Gaia DR4 250908179796841856,F,"CO2 ice 5.5 sigma_c (highest of 1118 field stars 4.1); our fit 8.4 +- 2.2 %, in all 3 passes"
+541690900397335680,Gaia DR4 541690900397335680,F,"water ice 9.4 and CO2 ice 7.1 sigma_c; our fit with a curved continuum: water 15.1 +- 2.1 %, CO2 11.3 +- 2.1 %, in all 3 passes"
+521289805739824640,J021822.87+704617.3,F,band at 3.3 micron
+433515788197481984,J025611.34+440252.1,F,bands at 3.3 and 3.5 micron
+212691011043809280,J053053.64+483841.9,F,"band at 3.5 micron, H alpha absorption filled in"
+5544754606787297280,J081241.41-351735.0,F,hydrocarbon band 3.29 micron
+5329213498411817472,J084004.97-480703.1,F,"3.29 micron hydrocarbon band, 16 sigma, 34 per cent above the continuum, at the place of the star"
+6066969273621441024,J132054.34-550749.6,F,"band at 3.53 micron, 4.2 sigma, limit 4 (3.6 sigma above a curved continuum): weak proof"
+6017945241280623104,J162446.45-395615.0,F,"water ice 5.8 sigma_c (value over error 5.1, field limit 3.5; 4.4 without the best visit); our fit: 40 +- 7 % deep, in all 3 passes"
+5965075022812263936,J171027.32-441551.0,F,diamond bands 3.43 and 3.53 micron
+4172586570902823680,J181103.98-070542.2,F,"3.29 micron hydrocarbon band, 6.6 sigma, 25 per cent above the continuum, at the place of the star"
+1980649599069336832,J215426.54+511811.3,F,hydrocarbon band 3.29 micron

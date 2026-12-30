@@ -1,0 +1,6 @@
+source,wavelength_um,semi_amplitude_percent,error_percent,half_width_um
+"J060604, SPHEREx",1.81,0.8407,0.5905,0.19
+"J060604, SPHEREx",2.2,0.9772,0.5037,0.2
+"J060604, Gaia G",0.62,0.81,0.08,
+"comparison stars, mean",1.84,0.01,0.15,
+"comparison stars, mean",2.23,0.18,0.16,

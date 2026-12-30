@@ -1,0 +1,58 @@
+star,test,effect,effect_as_written,last_step,text
+J002327,youth,ambiguous,ambiguous,False,"two lists give it as a member of the cluster Mayer 1 (22 to 107 Myr), two others do not: disputed"
+J024011,other,remark,remark,False,"possible member of the cluster UBC_422 (46 Myr) in one list (P 0.49), but its motion differs by 4 sigma_c"
+J024710,chance,remark,remark,False,chance product 0.105 when red sources are counted over a wider area
+J031557,other,remark,remark,False,"an old list puts it in Stock 23, Gaia motion and distance exclude that"
+J032136,other,remark,remark,False,infrared light curve irregular
+J032136,visible light,origin,origin,False,"it fades by up to 0.9 mag in at least 38 irregular events and gets redder (1.24 times as strong in g as in r, ZTF): dust passes in front of the star"
+J033155,other,remark,remark,False,young-star candidate from infrared colours
+J034840,other,remark,remark,False,young-star candidate and quasi-periodic dipper in two lists from brightness and light curves; LAMOST type A1
+J034840,visible light,origin,origin,False,"it fades by up to 1 mag in at least 8 irregular events and gets redder (1.33 times as strong in g as in r, ZTF); published as a young star with fades: dust passes in front of the star"
+J040852,other,remark,remark,False,"young-star candidate from infrared colours; star of the same distance 2.27 arcsec away, 3.4 mag fainter; its visible changes are 1.38 (1.30 to 1.45) times as large in g as in r"
+J042637,visible light,origin,origin,False,"it fades by up to 1.2 mag at irregular times and gets redder (1.3 times as strong in BP as in RP, Gaia): dust passes in front of the star"
+J043036,other,remark,remark,False,young-star candidate from brightness fits
+J045122,other,remark,remark,False,normal G8 spectrum with normal H alpha (LAMOST); the best galaxy is only 10 worse in chi-squared
+J045937,image,remark,remark,False,WISE flags a halo of a neighbour in W1 and W2
+J050442,chance,remark,remark,False,chance product 0.030 when red sources are counted over a wider area
+J050547,youth,remark,remark,False,SIMBAD calls it a possible young star; a catalogue label alone is not counted
+J062758,other,remark,remark,False,"possible active galaxy in one list from infrared colours, no galaxy spectrum fits; star 4.8 mag fainter 1.84 arcsec away, the 12 micron source is within 0.28 arcsec of the bright star"
+J064400,companion,remark,remark,False,"Gaia sees an acceleration, so it has a companion"
+J064400,visible light,origin,origin,False,"it fades by up to 0.5 mag at irregular times and gets redder (1.44 times as strong in BP as in RP, Gaia; ZTF shows more such events): dust passes in front of the star"
+J070240,12 micron,remark,remark,False,AKARI 9 micron 2.6 sigma above every sum of blackbodies
+J093128,youth,remark,remark,False,published young-star candidate from infrared colours
+J121720,visible light,origin,origin,False,"it fades by up to 1.2 mag at irregular times and gets redder (1.5 times as strong in BP as in RP, Gaia): dust passes in front of the star"
+J131834,size,remark,remark,False,close pair of nearly equal light
+J131834,youth,ambiguous,remark,True,"33 stars share its motion where 8 are expected, their low-mass members lie 0.96 mag above the main sequence (limit 1.0), its H alpha index is 4.97 sigma_c high (limit 5), it is a close pair of nearly equal light, and it misses three criteria of the automatic selection; together this points to a young star but does not prove it"
+J141635,class,remark,remark,False,one temperature describes it only with the cooler star temperature from its colour
+J141635,visible light,ambiguous,ambiguous,False,"it fades by up to 0.3 mag, often, and gets redder (1.29 times as strong in g as in r, ZTF; 1.4 times in BP as in RP, Gaia): dust in front of the star is probable, but star spots on this cool star are not excluded"
+J150746,class,remark,remark,False,class II in a fit in which the extinction is free
+J151524,youth,origin,origin,False,"member of the cluster ASCC 79 (5 Myr) with probability 1.0 in Cantat-Gaudin et al. (2020), 6 pc from its centre, low-mass neighbours raised by 2 mag"
+J153044,other,remark,remark,False,"X-ray source 3 arcsec away; P 0.48 in the young group SCYA-6; second star 0.71 arcsec away, 1.2 mag fainter, so colours are mixed; Gaia temperature of 15,300 K does not fit its brightness, 6400 K does"
+J155252,other,remark,remark,False,"listed as eclipsing, 15.1 d; very bright source near"
+J163011,other,remark,remark,False,"3 to 4 mag fainter on old plates; star of the same distance 1.63 arcsec away, 2.8 mag fainter"
+J163146,H alpha,remark,remark,False,"H alpha of the second pipeline stands at the limit of 5: 4.5 sigma_c with 574 control stars, 5.3 with 1127, and 3.7 to 6.8 over 27 choices; an optical spectrum would decide"
+J163146,energy,remark,remark,False,the visible star pays only a small part of what the infrared changes need
+J172908,other,remark,remark,False,"parallax only 5 sigma; the fit gives all light at 1.2 micron to the infrared source, so no radius is measured"
+J172908,visible light,origin,origin,False,"it fades irregularly by 2 to 3 mag and gets redder (1.14 times as strong in g as in r, ZTF): dust passes in front of the star"
+J173933,other,remark,remark,False,"RUWE 4.5: probably a close double, distance and radius uncertain"
+J175436,type,remark,remark,False,"planetary nebula candidate without a spectrum; quasar candidate of Gaia, but its parallax is 8 sigma"
+J181022,chance,remark,remark,False,chance product 0.18 when red sources are counted over a wider area
+J181022,visible light,origin,origin,False,"it fades by up to 0.5 mag at irregular times and gets redder (1.26 times as strong in g as in r, ZTF): dust passes in front of the star"
+J181248,galaxy,remark,remark,False,close to the limit of the galaxy rule: it remains unexplained with the best temperature of its swarm and not if the swarm is hotter by one standard error; in the second pipeline one temperature fails and a galaxy is close
+J191959,other,remark,remark,False,not known which of the two stars (0.23 arcsec) has the infrared light; young-star candidate in one list (P 0.76); narrow-band H alpha 4.3 sigma_c
+J191959,visible light,origin,origin,False,"it fades by up to 1.1 mag in long irregular episodes and gets redder (1.3 times as strong in BP as in RP, Gaia): dust passes in front of the star"
+J201416,other,remark,remark,False,cold source of 252 mJy at 100 micron 1.3 arcsec away
+J201416,visible light,origin,origin,False,"it fades by up to 0.7 mag at irregular times and gets redder (1.4 times as strong in BP as in RP, Gaia; ZTF shows more such events, and the published eclipse period of 8.91 d does not fit): dust passes in front of the star"
+J201840,other,remark,remark,False,H alpha filled by 3.1 to 4.2 sigma at two IPHAS epochs; its fades are grey
+J211953,ice,remark,remark,False,the feature at 3 micron is the water band of a cool star
+J211953,size,size,origin,False,"7 to 11 dwarf radii in a fit with free star temperature, limit 2"
+J211953,youth,remark,remark,False,called a young star by the Gaia classifier (0.99); a catalogue label alone is not counted
+J212031,H alpha,remark,origin,False,"the prism index is 6.9 sigma_c high against equally red stars; it is a step where the blue and the red spectrum join, and nothing peaks at 656 nm"
+J212031,visible light,origin,origin,False,"steady until 2020, since then it fades irregularly by up to 2.5 mag and gets redder (1.14 times as strong in g as in r, ZTF): dust passes in front of the star"
+J212031,youth,remark,remark,False,called a young star by the Gaia classifier (0.995); a catalogue label alone is not counted
+J213315,other,remark,remark,False,in young-star lists from infrared colours; infrared light curve irregular
+J213315,visible light,origin,origin,False,"it varies irregularly by up to 2 mag in BP and gets redder when faint (1.5 times as strong in BP as in RP, Gaia; ZTF agrees): dust passes in front of the star"
+J214655,other,remark,remark,False,possible member of the young groups SCYA-24 (P 0.53) and NGC 7129 (P 0.13); no star temperature gives both a dwarf radius and normal H alpha; H alpha is 5.0 to 5.5 sigma_c weak against stars of the same temperature
+J220430,other,remark,remark,False,young-star candidate in three infrared lists; faint star 0.42 arcsec away
+J222457,companion,remark,remark,False,eclipsing binary
+J222457,visible light,origin,origin,False,"it fades by up to 0.3 mag and gets redder (1.6 times as strong in BP as in RP, Gaia); published dipper in TESS data (Capistrant et al. 2022): dust passes in front of the star"

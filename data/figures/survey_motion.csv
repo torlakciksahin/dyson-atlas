@@ -1,0 +1,11 @@
+group,stars,flux_share,motion_ratio,error
+offset excesses,259,0.0264265,1.02163,0.0608423
+offset excesses,258,0.328245,0.731582,0.0462515
+offset excesses,413,0.499001,0.481113,0.0326114
+offset excesses,229,0.701881,0.387878,0.0454876
+offset excesses,32,0.867373,0.291513,0.129746
+centred excesses,10,0.348646,1.22329,0.0767523
+centred excesses,48,0.507178,0.962902,0.0351257
+centred excesses,75,0.69163,1.01785,0.0702719
+centred excesses,46,0.847494,0.700029,0.211808
+centred excesses,42,0.947804,0.897299,0.0678659

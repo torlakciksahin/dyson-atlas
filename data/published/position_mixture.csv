@@ -1,0 +1,10 @@
+stars,number,radius,best_share,lower_limit_95
+both classes,26,as accepted,1.0,0.6981745621252219
+both classes,26,0.6 arcsec,1.0,0.8746233503382602
+both classes,26,1.0 arcsec,1.0,0.8883449095602985
+class I,11,as accepted,1.0,0.3181524950940915
+class I,11,0.6 arcsec,1.0,0.7107395721790435
+class I,11,1.0 arcsec,1.0,0.7575632675778838
+class II,15,as accepted,1.0,0.6319836012087561
+class II,15,0.6 arcsec,1.0,0.8097341097284022
+class II,15,1.0 arcsec,1.0,0.822636006843899

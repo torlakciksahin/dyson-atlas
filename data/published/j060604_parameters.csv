@@ -1,0 +1,118 @@
+model,parameter,value
+sinusoid,area,0.053116
+sinusoid,variation,0.55717
+sinusoid,temperature,550.43
+sinusoid,phase,-0.071867
+sinusoid,reflectance,0.0079996
+sinusoid,cool_area,1.6484
+sinusoid,cool_temperature,265.71
+sinusoid,star_w1,1.0216
+sinusoid,star_w2,0.99511
+sinusoid,gain_4,1.0006
+sinusoid,gain_5,0.99627
+sinusoid,gain_6,1.0104
+sinusoid,fast,0.23314
+sinusoid,fast_phase,0.13818
+eccentric orbits,area,2.0964
+eccentric orbits,eccentricity,0.61813
+eccentric orbits,spread,0.15744
+eccentric orbits,phase,-0.065637
+eccentric orbits,width,1.6155
+eccentric orbits,reflectance,0.22126
+eccentric orbits,star_w1,1.0061
+eccentric orbits,star_w2,1.0001
+eccentric orbits,gain_4,0.99893
+eccentric orbits,gain_5,1.0105
+eccentric orbits,gain_6,1.0079
+eccentric orbits,fast,0.23168
+eccentric orbits,fast_phase,0.13709
+"debris grains, bunch put in",area,1.7774
+"debris grains, bunch put in",eccentricity,0.64917
+"debris grains, bunch put in",spread,0.14027
+"debris grains, bunch put in",phase,-0.067383
+"debris grains, bunch put in",width,1.6154
+"debris grains, bunch put in",smallest,1.6488
+"debris grains, bunch put in",carbon,0.57266
+"debris grains, bunch put in",star_w1,1.0152
+"debris grains, bunch put in",star_w2,0.99795
+"debris grains, bunch put in",gain_4,1.0009
+"debris grains, bunch put in",gain_5,1.0061
+"debris grains, bunch put in",gain_6,1.0063
+"debris grains, bunch put in",fast,0.23256
+"debris grains, bunch put in",fast_phase,0.13798
+"debris held by a planet, same period",area,1.9055
+"debris held by a planet, same period",eccentricity,0.24654
+"debris held by a planet, same period",spread,0.26323
+"debris held by a planet, same period",phase,2.7622
+"debris held by a planet, same period",life,1.8221
+"debris held by a planet, same period",in_step,0.55463
+"debris held by a planet, same period",smallest,0.9798
+"debris held by a planet, same period",carbon,0.81853
+"debris held by a planet, same period",cool_area,1.3388
+"debris held by a planet, same period",cool_temperature,215.43
+"debris held by a planet, same period",star_w1,1.0078
+"debris held by a planet, same period",star_w2,0.99843
+"debris held by a planet, same period",gain_4,1.0052
+"debris held by a planet, same period",gain_5,1.0101
+"debris held by a planet, same period",gain_6,1.0138
+"debris held by a planet, same period",fast,0.23497
+"debris held by a planet, same period",fast_phase,0.12686
+"debris held by a planet, 2:1 resonance",area,1.7597
+"debris held by a planet, 2:1 resonance",eccentricity,0.73204
+"debris held by a planet, 2:1 resonance",spread,0.05
+"debris held by a planet, 2:1 resonance",phase,5.9534
+"debris held by a planet, 2:1 resonance",life,1.0848
+"debris held by a planet, 2:1 resonance",in_step,0.79069
+"debris held by a planet, 2:1 resonance",smallest,0.9798
+"debris held by a planet, 2:1 resonance",carbon,0.99735
+"debris held by a planet, 2:1 resonance",cool_area,1.4899
+"debris held by a planet, 2:1 resonance",cool_temperature,217.76
+"debris held by a planet, 2:1 resonance",star_w1,1.0145
+"debris held by a planet, 2:1 resonance",star_w2,0.99683
+"debris held by a planet, 2:1 resonance",gain_4,1.0119
+"debris held by a planet, 2:1 resonance",gain_5,1.0106
+"debris held by a planet, 2:1 resonance",gain_6,1.0005
+"debris held by a planet, 2:1 resonance",fast,0.23082
+"debris held by a planet, 2:1 resonance",fast_phase,0.14427
+star-facing collectors,area,0.16441
+star-facing collectors,width,1.4367
+star-facing collectors,temperature,551.59
+star-facing collectors,phase,-0.069437
+star-facing collectors,reflectance,0.31825
+star-facing collectors,cool_area,1.6391
+star-facing collectors,cool_temperature,266.47
+star-facing collectors,star_w1,1.0213
+star-facing collectors,star_w2,0.99553
+star-facing collectors,gain_4,1.0018
+star-facing collectors,gain_5,0.99764
+star-facing collectors,gain_6,1.0077
+star-facing collectors,fast,0.23335
+star-facing collectors,fast_phase,0.13911
+"precessing ring, flat faces",width,0.54239
+"precessing ring, flat faces",longitude,0.25415
+"precessing ring, flat faces",latitude,0.50495
+"precessing ring, flat faces",phase,0.46763
+"precessing ring, flat faces",reflectance,0.30569
+"precessing ring, flat faces",cool_area,1.444
+"precessing ring, flat faces",cool_temperature,273.91
+"precessing ring, flat faces",star_w1,1.0176
+"precessing ring, flat faces",star_w2,0.99701
+"precessing ring, flat faces",gain_4,1.0002
+"precessing ring, flat faces",gain_5,1.0033
+"precessing ring, flat faces",gain_6,1.0158
+"precessing ring, flat faces",fast,0.23711
+"precessing ring, flat faces",fast_phase,0.13534
+"precessing ring, rising faces",width,0.19263
+"precessing ring, rising faces",longitude,3.499
+"precessing ring, rising faces",latitude,-0.81433
+"precessing ring, rising faces",phase,0.38606
+"precessing ring, rising faces",reflectance,0.3337
+"precessing ring, rising faces",cool_area,1.5051
+"precessing ring, rising faces",cool_temperature,273.51
+"precessing ring, rising faces",star_w1,1.0182
+"precessing ring, rising faces",star_w2,0.99503
+"precessing ring, rising faces",gain_4,0.99936
+"precessing ring, rising faces",gain_5,0.99625
+"precessing ring, rising faces",gain_6,1.0141
+"precessing ring, rising faces",fast,0.2339
+"precessing ring, rising faces",fast_phase,0.13765

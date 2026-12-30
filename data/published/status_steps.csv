@@ -1,0 +1,11 @@
+step,stars,unexplained,ambiguous,natural_origin,enter,leave
+"preliminary list, before the vetting with one method",,24,,,,
+"rules as first written, a missing count of red sources read as zero",80.0,32,31.0,17.0,J050547 J045937 J182211 J070240 J075801 J114356 J163146 J064559 J204855 J222241 J051838 J131834 J074132 J232249,J141635 J150254 J062016 J062318 J013742 J160728
+red sources counted where the count was missing or old,80.0,32,31.0,17.0,J050442,J232249
+12 micron: true significance in both pipelines,80.0,31,33.0,16.0,,J025555
+a natural origin must be found by both pipelines,80.0,31,35.0,14.0,,
+weak signs of gas added up,80.0,30,36.0,14.0,,J074132
+"not a dwarf is ambiguous, not a natural origin",80.0,30,39.0,11.0,,
+"stars added later, measured in the same way",103.0,30,55.0,18.0,,
+"one version or one pipeline is enough for ambiguous (12 micron, galaxy, lines)",103.0,27,58.0,18.0,,J070240 J075801 J173654
+individual judgement on all evidence together,103.0,26,59.0,18.0,,J131834

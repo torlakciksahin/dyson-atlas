@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dysonatlas"
+version = "1.0.0"
+description = "A search for partial Dyson spheres among 48 million stars"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = ["numpy>=2.0", "scipy>=1.11", "pandas>=2.2", "pyarrow>=14", "matplotlib>=3.8"]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools]
+packages = ["dysonatlas", "dysonatlas.figures", "dysonatlas.j060604"]

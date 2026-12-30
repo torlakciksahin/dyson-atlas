@@ -1,0 +1,1881 @@
+star,test,power,counts,passed,margin
+J225023,galaxy,1.0,True,True,1.0
+J225023,chance,0.0,False,True,0.8531888772806276
+J225023,"H alpha, catalogue",0.35,False,True,1.0
+J225023,"H alpha, prism",0.7,False,True,1.0
+J225023,calcium,0.5,False,True,1.0
+J225023,3.29 micron,0.875,True,True,1.0
+J225023,3.53 micron,1.0,False,True,0.95491284525
+J225023,gas lines,1.0,True,True,0.84852450825
+J225023,young group,1.0,True,True,
+J225023,silicate,0.1,False,True,0.5104807266666667
+J190653,galaxy,0.935,True,True,1.0
+J190653,chance,0.0,False,True,0.6617070290074529
+J190653,"H alpha, catalogue",0.35,False,True,1.0
+J190653,"H alpha, prism",0.45,False,True,0.99075444584
+J190653,calcium,0.75,False,True,1.0
+J190653,3.29 micron,0.875,True,True,1.0
+J190653,3.53 micron,1.0,False,True,1.0
+J190653,gas lines,1.0,True,True,0.8189658255
+J190653,young group,1.0,True,True,
+J190653,silicate,0.0,False,True,0.9999868116708
+J101654,galaxy,0.985,True,True,1.0
+J101654,chance,0.0,False,True,0.8638065194505795
+J101654,"H alpha, catalogue",0.35,False,True,0.959752214
+J101654,"H alpha, prism",0.7,False,True,1.0
+J101654,calcium,0.75,False,True,1.0
+J101654,3.29 micron,0.9375,True,True,0.795281609
+J101654,3.53 micron,1.0,False,True,1.0
+J101654,gas lines,1.0,True,True,0.759012434
+J101654,young group,1.0,True,True,
+J101654,silicate,0.0,False,True,0.9971021648033334
+J050442,galaxy,1.0,True,True,1.0
+J050442,chance,0.0,False,True,0.028245907745800936
+J050442,"H alpha, catalogue",0.35,False,True,0.8042321478000001
+J050442,"H alpha, prism",0.45,False,True,0.8306787663999999
+J050442,calcium,0.5,False,True,0.777870148
+J050442,3.29 micron,0.9375,True,True,0.776525352
+J050442,3.53 micron,1.0,False,True,0.67196078
+J050442,gas lines,1.0,True,True,0.5352147975
+J050442,young group,1.0,True,True,
+J050442,silicate,0.0,False,True,1.0
+J144944,galaxy,0.96,True,True,1.0
+J144944,chance,0.0,False,True,0.6716174840024101
+J144944,"H alpha, catalogue",0.35,False,True,0.718190136
+J144944,"H alpha, prism",0.7,False,True,0.834446231
+J144944,calcium,0.75,False,True,0.971687718
+J144944,3.29 micron,1.0,True,True,0.9249819915
+J144944,3.53 micron,1.0,False,True,1.0
+J144944,gas lines,1.0,True,True,0.3616534575
+J144944,young group,1.0,True,True,
+J144944,silicate,0.0,False,True,0.96477305
+J181248,galaxy,0.985,True,True,1.0
+J181248,chance,0.0,False,True,0.35343189938869224
+J181248,"H alpha, catalogue",0.35,False,True,1.0
+J181248,"H alpha, prism",0.45,False,True,0.78229156
+J181248,calcium,0.5,False,True,0.847466945
+J181248,3.29 micron,0.9375,True,True,1.0
+J181248,3.53 micron,1.0,False,True,1.0
+J181248,gas lines,0.0,False,True,0.5826636199999999
+J181248,young group,0.99,True,True,
+J181248,silicate,0.0,False,True,0.96220424
+J103639,galaxy,0.985,True,True,1.0
+J103639,chance,0.0,False,True,0.8337308895261755
+J103639,"H alpha, catalogue",0.35,False,True,0.9494590248
+J103639,"H alpha, prism",0.7,False,True,0.781767924
+J103639,calcium,0.5,False,True,0.9508529178
+J103639,3.29 micron,0.875,True,True,0.9012613592500001
+J103639,3.53 micron,1.0,False,True,0.8710220215
+J103639,gas lines,1.0,True,True,0.95370271225
+J103639,young group,,False,True,
+J103639,silicate,0.0,False,True,0.9999855157533
+J050547,galaxy,0.955,True,True,1.0
+J050547,chance,0.0,False,True,0.010861295681060978
+J050547,"H alpha, catalogue",0.35,False,True,0.934788367
+J050547,"H alpha, prism",0.65,False,True,0.654809262
+J050547,calcium,0.5,False,True,0.578324764
+J050547,3.29 micron,0.9375,True,True,1.0
+J050547,3.53 micron,1.0,False,True,1.0
+J050547,gas lines,1.0,True,True,0.761275402
+J050547,young group,,False,True,
+J050547,silicate,0.0,False,True,0.8664371373333333
+J052821,galaxy,0.995,True,True,1.0
+J052821,chance,0.0,False,True,0.06665006974352872
+J052821,"H alpha, catalogue",0.35,False,True,0.8565280604000001
+J052821,"H alpha, prism",0.4,False,True,0.8881975794
+J052821,calcium,0.5,False,True,0.9055235814
+J052821,3.29 micron,0.875,True,True,0.7262174025
+J052821,3.53 micron,1.0,False,True,1.0
+J052821,gas lines,0.0,False,True,1.0
+J052821,young group,1.0,True,True,
+J052821,silicate,0.0,False,True,1.0
+J174601,galaxy,0.74,False,True,1.0
+J174601,chance,0.0,False,True,0.6357351299123419
+J174601,"H alpha, catalogue",0.35,False,True,0.9651626644
+J174601,"H alpha, prism",0.7,False,True,0.9093868392
+J174601,calcium,0.75,False,True,1.0
+J174601,3.29 micron,1.0,True,True,0.95445198425
+J174601,3.53 micron,1.0,False,True,1.0
+J174601,gas lines,1.0,True,True,0.7233029025
+J174601,young group,1.0,True,True,
+J174601,silicate,0.0,False,True,0.9947838129
+J141635,galaxy,0.78,False,True,1.0
+J141635,chance,0.0,False,True,0.3738458363104529
+J141635,"H alpha, catalogue",0.3,False,True,0.9484972700000001
+J141635,"H alpha, prism",0.2,False,True,0.687363456
+J141635,calcium,0.75,False,True,1.0
+J141635,3.29 micron,0.9375,True,True,0.89855423225
+J141635,3.53 micron,1.0,False,True,0.94280999825
+J141635,gas lines,1.0,True,True,0.7875830082499999
+J141635,young group,,False,True,
+J141635,silicate,0.0,False,True,0.9921948876
+J075411,galaxy,0.99,True,True,1.0
+J075411,chance,0.0,False,True,0.7212500381631616
+J075411,"H alpha, catalogue",0.35,False,True,1.0
+J075411,"H alpha, prism",0.6,False,True,1.0
+J075411,calcium,,False,True,
+J075411,3.29 micron,0.625,False,True,0.83953394625
+J075411,3.53 micron,1.0,False,True,1.0
+J075411,gas lines,0.0,False,True,0.5059436900000001
+J075411,young group,0.0,False,True,
+J075411,silicate,0.0,False,True,0.9796127551666667
+J045937,galaxy,0.94,True,True,1.0
+J045937,chance,1.0,True,True,0.9778637588635464
+J045937,"H alpha, catalogue",0.35,False,True,0.9257329418
+J045937,"H alpha, prism",0.7,False,True,1.0
+J045937,calcium,0.75,False,True,0.19522620400000013
+J045937,3.29 micron,0.875,True,True,0.95578460725
+J045937,3.53 micron,1.0,False,True,0.985313360525
+J045937,gas lines,1.0,True,True,0.9175555037500001
+J045937,young group,1.0,True,True,
+J045937,silicate,0.05,False,True,0.8857725476666667
+J100105,galaxy,0.925,True,True,1.0
+J100105,chance,0.0,False,True,0.8964794768763259
+J100105,"H alpha, catalogue",0.35,False,True,0.915255764
+J100105,"H alpha, prism",0.7,False,True,0.895689799
+J100105,calcium,0.75,False,True,0.9480597802
+J100105,3.29 micron,1.0,True,True,0.87503431125
+J100105,3.53 micron,1.0,False,True,0.97487503075
+J100105,gas lines,1.0,True,True,0.8698329822499999
+J100105,young group,1.0,True,True,
+J100105,silicate,0.0,False,True,0.8399687466666667
+J182211,galaxy,0.96,True,True,1.0
+J182211,chance,1.0,True,True,1.0
+J182211,"H alpha, catalogue",0.35,False,True,1.0
+J182211,"H alpha, prism",0.65,False,True,0.927174197
+J182211,calcium,,False,True,
+J182211,3.29 micron,0.9375,True,True,1.0
+J182211,3.53 micron,1.0,False,True,1.0
+J182211,gas lines,1.0,True,True,0.8542269972500001
+J182211,young group,1.0,True,True,
+J182211,silicate,0.0,False,True,0.9985494803933334
+J070240,galaxy,0.855,True,True,1.0
+J070240,chance,1.0,True,True,1.0
+J070240,"H alpha, catalogue",0.35,False,True,1.0
+J070240,"H alpha, prism",0.7,False,True,0.848562064
+J070240,calcium,0.75,False,True,1.0
+J070240,3.29 micron,0.875,True,True,0.90198262075
+J070240,3.53 micron,1.0,False,True,1.0
+J070240,gas lines,1.0,True,True,0.8459904535
+J070240,young group,1.0,True,True,
+J070240,silicate,0.35,False,True,0.3447394433333334
+J075801,galaxy,0.96,True,True,1.0
+J075801,chance,1.0,True,True,1.0
+J075801,"H alpha, catalogue",0.05,False,True,0.99344276312
+J075801,"H alpha, prism",0.6,False,True,0.8450535351999999
+J075801,calcium,,False,True,
+J075801,3.29 micron,1.0,True,True,0.8450543699999999
+J075801,3.53 micron,1.0,False,True,1.0
+J075801,gas lines,1.0,True,True,0.7247896650000001
+J075801,young group,1.0,True,True,
+J075801,silicate,0.4,False,True,0.12621123999999995
+J173654,galaxy,0.87,True,True,1.0
+J173654,chance,1.0,True,True,0.9284526696275386
+J173654,"H alpha, catalogue",0.35,False,True,1.0
+J173654,"H alpha, prism",0.7,False,True,0.41157313000000006
+J173654,calcium,0.75,False,True,0.9245495534
+J173654,3.29 micron,0.8125,True,True,1.0
+J173654,3.53 micron,1.0,False,True,1.0
+J173654,gas lines,1.0,True,True,0.480816245
+J173654,young group,1.0,True,True,
+J173654,silicate,0.0,False,True,0.4810150533333334
+J181647,galaxy,0.91,True,True,1.0
+J181647,chance,0.0,False,True,0.5585070330286417
+J181647,"H alpha, catalogue",0.35,False,True,1.0
+J181647,"H alpha, prism",0.7,False,True,0.8538944025999999
+J181647,calcium,0.75,False,True,0.679289622
+J181647,3.29 micron,1.0,True,True,1.0
+J181647,3.53 micron,1.0,False,True,0.96697910725
+J181647,gas lines,1.0,True,True,1.0
+J181647,young group,1.0,True,True,
+J181647,silicate,0.05,False,True,0.879548566
+J085523,galaxy,0.925,True,True,1.0
+J085523,chance,0.0,False,True,0.8567517512400673
+J085523,"H alpha, catalogue",0.35,False,True,1.0
+J085523,"H alpha, prism",0.7,False,True,1.0
+J085523,calcium,0.75,False,True,1.0
+J085523,3.29 micron,0.8125,True,True,0.8887181695
+J085523,3.53 micron,1.0,False,True,1.0
+J085523,gas lines,1.0,True,True,0.6686743024999999
+J085523,young group,1.0,True,True,
+J085523,silicate,0.0,False,True,1.0
+J192338,galaxy,0.825,True,True,1.0
+J192338,chance,0.0,False,True,0.24574223509774618
+J192338,"H alpha, catalogue",0.35,False,True,0.9694770926
+J192338,"H alpha, prism",0.4,False,True,0.8941665342
+J192338,calcium,0.75,False,True,1.0
+J192338,3.29 micron,0.9375,True,True,0.82842655575
+J192338,3.53 micron,1.0,False,True,1.0
+J192338,gas lines,1.0,True,True,0.5605368925
+J192338,young group,1.0,True,True,
+J192338,silicate,0.0,False,True,0.9752017955666666
+J114356,galaxy,0.77,False,True,1.0
+J114356,chance,0.0,False,True,0.8422556462065982
+J114356,"H alpha, catalogue",0.35,False,True,1.0
+J114356,"H alpha, prism",0.65,False,True,0.899572348
+J114356,calcium,,False,True,
+J114356,3.29 micron,0.875,True,True,0.49974621249999995
+J114356,3.53 micron,1.0,False,True,0.6951013575
+J114356,gas lines,1.0,True,True,0.5353160175
+J114356,young group,1.0,True,True,
+J114356,silicate,0.0,False,True,0.9987452241633333
+J201043,galaxy,0.82,True,True,1.0
+J201043,chance,1.0,True,True,0.9869203471491194
+J201043,"H alpha, catalogue",0.35,False,True,0.9400087578
+J201043,"H alpha, prism",0.5,False,True,0.8603998976
+J201043,calcium,0.5,False,True,1.0
+J201043,3.29 micron,0.3125,False,True,1.0
+J201043,3.53 micron,1.0,False,True,1.0
+J201043,gas lines,0.0,False,True,0.84560127725
+J201043,young group,1.0,True,True,
+J201043,silicate,0.0,False,True,0.9828879727666666
+J163146,galaxy,0.8,True,True,1.0
+J163146,chance,0.0,False,True,0.3888946033917887
+J163146,"H alpha, catalogue",0.35,False,True,0.605150642
+J163146,"H alpha, prism",0.7,False,True,0.1288672099999999
+J163146,calcium,0.5,False,True,0.9491483272
+J163146,3.29 micron,0.625,False,True,0.5521604275
+J163146,3.53 micron,1.0,False,True,0.97464466125
+J163146,gas lines,1.0,True,True,1.0
+J163146,young group,1.0,True,True,
+J163146,silicate,0.0,False,True,0.9997150536883334
+J181022,galaxy,0.97,True,True,1.0
+J181022,chance,0.0,False,True,0.017804647654238392
+J181022,"H alpha, catalogue",0.3,False,True,1.0
+J181022,"H alpha, prism",0.4,False,True,0.9683740644
+J181022,calcium,0.5,False,True,0.719760452
+J181022,3.29 micron,0.875,True,True,0.8552741425
+J181022,3.53 micron,1.0,False,True,1.0
+J181022,gas lines,0.0,False,True,1.0
+J181022,young group,1.0,True,True,
+J181022,silicate,0.0,False,True,1.0
+J024710,galaxy,0.865,True,True,1.0
+J024710,chance,0.0,False,True,0.09697543893032201
+J024710,"H alpha, catalogue",0.3,False,True,1.0
+J024710,"H alpha, prism",0.6,False,True,1.0
+J024710,calcium,,False,True,
+J024710,3.29 micron,0.875,True,True,1.0
+J024710,3.53 micron,1.0,False,True,1.0
+J024710,gas lines,1.0,True,True,0.605529435
+J024710,young group,0.0,False,True,
+J024710,silicate,0.15,False,True,0.7699217836666666
+J064559,galaxy,0.84,True,True,1.0
+J064559,chance,1.0,True,True,0.9670475058811567
+J064559,"H alpha, catalogue",0.35,False,True,0.636388834
+J064559,"H alpha, prism",0.7,False,True,0.0
+J064559,calcium,0.5,False,True,0.9890443111
+J064559,3.29 micron,0.625,False,True,0.92561424175
+J064559,3.53 micron,1.0,False,True,1.0
+J064559,gas lines,0.0,False,True,0.87156206275
+J064559,young group,0.0,False,True,
+J064559,silicate,0.0,False,True,0.9950952916
+J204855,galaxy,0.8,True,True,1.0
+J204855,chance,0.0,False,True,0.17048379723656804
+J204855,"H alpha, catalogue",0.35,False,True,0.628069546
+J204855,"H alpha, prism",0.4,False,True,0.8166309871999999
+J204855,calcium,,False,True,
+J204855,3.29 micron,0.3125,False,True,0.7635991977500001
+J204855,3.53 micron,1.0,False,True,1.0
+J204855,gas lines,0.0,False,True,0.92736735325
+J204855,young group,0.0,False,True,
+J204855,silicate,0.0,False,True,0.9933366382333333
+J222241,galaxy,0.855,True,True,1.0
+J222241,chance,0.0,False,True,0.9086901883629533
+J222241,"H alpha, catalogue",0.35,False,True,0.271610734
+J222241,"H alpha, prism",0.55,False,True,0.74682266
+J222241,calcium,0.25,False,True,0.970499353
+J222241,3.29 micron,0.4375,False,True,0.5475248025
+J222241,3.53 micron,1.0,False,True,1.0
+J222241,gas lines,0.0,False,True,0.83680357175
+J222241,young group,0.0,False,True,
+J222241,silicate,0.0,False,True,1.0
+J051838,galaxy,0.965,True,True,1.0
+J051838,chance,0.0,False,True,0.14188785008447669
+J051838,"H alpha, catalogue",0.35,False,True,1.0
+J051838,"H alpha, prism",0.4,False,True,1.0
+J051838,calcium,,False,True,
+J051838,3.29 micron,0.75,False,True,0.716176945
+J051838,3.53 micron,1.0,False,True,1.0
+J051838,gas lines,0.0,False,True,1.0
+J051838,young group,0.0,False,True,
+J051838,silicate,0.0,False,True,1.0
+J131834,galaxy,0.88,True,True,1.0
+J131834,chance,0.0,False,True,0.6963528969220297
+J131834,"H alpha, catalogue",0.05,False,True,0.8805423616
+J131834,"H alpha, prism",0.6,False,True,0.005440751999999938
+J131834,calcium,,False,True,
+J131834,3.29 micron,0.625,False,True,0.689070495
+J131834,3.53 micron,1.0,False,True,0.92042774925
+J131834,gas lines,0.0,False,True,0.88256174275
+J131834,young group,1.0,True,False,
+J131834,silicate,0.2,False,True,0.62045759
+J145218,galaxy,0.725,False,True,1.0
+J145218,chance,0.0,False,True,0.8947457385298524
+J145218,"H alpha, catalogue",0.35,False,True,0.8387840564
+J145218,"H alpha, prism",0.4,False,True,0.839523307
+J145218,calcium,0.75,False,True,0.9840003863
+J145218,3.29 micron,0.6875,False,True,0.90588491325
+J145218,3.53 micron,1.0,False,True,1.0
+J145218,gas lines,0.0,False,True,1.0
+J145218,young group,,False,True,
+J145218,silicate,0.0,False,True,1.0
+J025555,galaxy,0.9,True,True,1.0
+J025555,chance,1.0,True,True,0.9954577795251001
+J025555,"H alpha, catalogue",0.35,False,True,0.8583883484
+J025555,"H alpha, prism",0.7,False,True,0.8183219241999999
+J025555,calcium,0.75,False,True,0.492680754
+J025555,3.29 micron,0.9375,True,True,1.0
+J025555,3.53 micron,1.0,False,True,1.0
+J025555,gas lines,1.0,True,True,0.75798292125
+J025555,young group,1.0,True,True,
+J025555,silicate,0.25,False,True,0.06882233999999998
+J150254,galaxy,0.945,True,True,1.0
+J150254,chance,1.0,True,True,0.9481997010236111
+J150254,"H alpha, catalogue",0.35,False,True,0.8180413092000001
+J150254,"H alpha, prism",0.7,False,True,0.8294591708
+J150254,calcium,0.75,False,True,1.0
+J150254,3.29 micron,0.9375,True,True,0.991303163925
+J150254,3.53 micron,1.0,False,True,1.0
+J150254,gas lines,1.0,True,True,0.5585542175
+J150254,young group,1.0,True,True,
+J150254,silicate,0.0,False,True,1.0
+J013819,galaxy,,False,False,
+J013819,chance,1.0,True,True,1.0
+J013819,"H alpha, catalogue",0.35,False,True,0.763371476
+J013819,"H alpha, prism",0.4,False,True,0.955652264
+J013819,calcium,0.25,False,True,1.0
+J013819,3.29 micron,0.875,True,True,1.0
+J013819,3.53 micron,1.0,False,True,0.996894690275
+J013819,gas lines,1.0,True,True,1.0
+J013819,young group,0.97,True,True,
+J013819,silicate,0.45,False,False,0.0
+J062016,galaxy,0.865,True,True,1.0
+J062016,chance,0.0,False,True,0.5308935633043191
+J062016,"H alpha, catalogue",0.35,False,True,0.9797361808
+J062016,"H alpha, prism",0.7,False,True,1.0
+J062016,calcium,0.75,False,True,1.0
+J062016,3.29 micron,1.0,True,True,1.0
+J062016,3.53 micron,1.0,False,True,1.0
+J062016,gas lines,1.0,True,True,0.8081964592499999
+J062016,young group,1.0,True,True,
+J062016,silicate,0.0,False,True,0.9195529453333333
+J072636,galaxy,0.865,True,True,1.0
+J072636,chance,0.0,False,False,0.0
+J072636,"H alpha, catalogue",0.35,False,True,0.808643416
+J072636,"H alpha, prism",0.7,False,True,0.98913397302
+J072636,calcium,0.75,False,True,0.867630241
+J072636,3.29 micron,1.0,True,True,0.88126738025
+J072636,3.53 micron,1.0,False,True,1.0
+J072636,gas lines,1.0,True,True,0.805623617
+J072636,young group,1.0,True,True,
+J072636,silicate,0.0,False,True,0.906847392
+J223823,galaxy,,False,False,
+J223823,chance,1.0,True,True,0.9423712607250971
+J223823,"H alpha, catalogue",0.35,False,True,0.8718013446
+J223823,"H alpha, prism",0.35,False,True,0.18079508600000005
+J223823,calcium,0.5,False,False,0.0
+J223823,3.29 micron,0.875,True,True,1.0
+J223823,3.53 micron,1.0,False,True,1.0
+J223823,gas lines,1.0,True,True,0.6909372325
+J223823,young group,1.0,True,True,
+J223823,silicate,0.0,False,True,0.682756253
+J213456,galaxy,0.885,True,True,1.0
+J213456,chance,0.0,False,False,0.0
+J213456,"H alpha, catalogue",0.35,False,True,1.0
+J213456,"H alpha, prism",0.7,False,True,1.0
+J213456,calcium,0.75,False,True,0.9076513026
+J213456,3.29 micron,0.9375,True,True,1.0
+J213456,3.53 micron,1.0,False,True,1.0
+J213456,gas lines,1.0,True,True,0.6446046875
+J213456,young group,1.0,True,True,
+J213456,silicate,0.05,False,True,0.67130552
+J062318,galaxy,0.99,True,False,0.0
+J062318,chance,1.0,True,True,0.9352616628062745
+J062318,"H alpha, catalogue",0.35,False,True,0.785960996
+J062318,"H alpha, prism",0.4,False,True,0.84327566
+J062318,calcium,0.5,False,True,0.620800056
+J062318,3.29 micron,0.875,True,True,1.0
+J062318,3.53 micron,1.0,False,True,0.882010592
+J062318,gas lines,0.0,False,True,0.87132251875
+J062318,young group,1.0,True,True,
+J062318,silicate,0.0,False,True,0.9871850413333333
+J113244,galaxy,,False,False,
+J113244,chance,1.0,True,True,0.7643187387098408
+J113244,"H alpha, catalogue",0.35,False,True,1.0
+J113244,"H alpha, prism",0.6,False,True,0.9608795778
+J113244,calcium,0.5,False,True,0.507633432
+J113244,3.29 micron,0.875,True,True,0.88772381275
+J113244,3.53 micron,1.0,False,True,1.0
+J113244,gas lines,0.0,False,True,0.55597159
+J113244,young group,1.0,True,True,
+J113244,silicate,0.25,False,True,0.061936710000000006
+J225013,galaxy,,False,False,
+J225013,chance,1.0,True,True,0.9381477520695267
+J225013,"H alpha, catalogue",0.35,False,True,0.692300838
+J225013,"H alpha, prism",0.7,False,True,1.0
+J225013,calcium,,False,True,
+J225013,3.29 micron,0.9375,True,True,1.0
+J225013,3.53 micron,1.0,False,True,1.0
+J225013,gas lines,1.0,True,True,0.71262118
+J225013,young group,0.0,False,True,
+J225013,silicate,0.0,False,True,1.0
+J071041,galaxy,,False,False,
+J071041,chance,0.0,False,True,0.9639441234203843
+J071041,"H alpha, catalogue",0.35,False,True,0.8726909312
+J071041,"H alpha, prism",0.6,False,True,0.562621568
+J071041,calcium,0.5,False,True,1.0
+J071041,3.29 micron,0.875,True,True,1.0
+J071041,3.53 micron,1.0,False,True,1.0
+J071041,gas lines,1.0,True,True,0.5876931075
+J071041,young group,0.99,True,True,
+J071041,silicate,0.0,False,True,1.0
+J002327,galaxy,0.51,False,True,1.0
+J002327,chance,0.0,False,True,0.8080743667087941
+J002327,"H alpha, catalogue",0.35,False,True,0.757203594
+J002327,"H alpha, prism",0.5,False,True,1.0
+J002327,calcium,,False,True,
+J002327,3.29 micron,0.875,True,True,0.83039553125
+J002327,3.53 micron,1.0,False,True,0.24544658249999995
+J002327,gas lines,1.0,True,True,0.45517935
+J002327,young group,0.0,False,True,
+J002327,silicate,0.0,False,True,1.0
+J064400,galaxy,0.815,True,True,1.0
+J064400,chance,0.0,False,True,0.6275832392968246
+J064400,"H alpha, catalogue",0.35,False,True,0.643689136
+J064400,"H alpha, prism",0.7,False,True,0.263676924
+J064400,calcium,0.5,False,True,0.8966729222
+J064400,3.29 micron,0.8125,True,True,0.02030114500000002
+J064400,3.53 micron,1.0,False,True,0.6466452174999999
+J064400,gas lines,1.0,True,True,0.29855785749999997
+J064400,young group,1.0,True,False,
+J064400,silicate,0.0,False,True,0.9874286794
+J151524,galaxy,0.565,False,True,1.0
+J151524,chance,0.0,False,True,0.20908968870057598
+J151524,"H alpha, catalogue",0.3,False,True,0.03070024799999993
+J151524,"H alpha, prism",0.7,False,True,0.635413048
+J151524,calcium,,False,True,
+J151524,3.29 micron,0.875,True,True,0.012668024999999972
+J151524,3.53 micron,1.0,False,True,0.43733263
+J151524,gas lines,1.0,True,True,0.40934804
+J151524,young group,0.0,False,False,
+J151524,silicate,0.0,False,True,0.9531764103333333
+J142017,galaxy,,False,False,
+J142017,chance,0.0,False,True,0.9514356532678979
+J142017,"H alpha, catalogue",0.35,False,True,0.36604088600000007
+J142017,"H alpha, prism",0.7,False,True,0.29995150800000003
+J142017,calcium,0.25,False,True,1.0
+J142017,3.29 micron,0.3125,False,True,0.706674495
+J142017,3.53 micron,1.0,False,True,1.0
+J142017,gas lines,0.0,False,True,1.0
+J142017,young group,1.0,True,True,
+J142017,silicate,0.0,False,True,0.99955584997
+J142855,galaxy,0.695,False,True,1.0
+J142855,chance,1.0,True,True,1.0
+J142855,"H alpha, catalogue",0.35,False,True,1.0
+J142855,"H alpha, prism",0.65,False,True,1.0
+J142855,calcium,0.5,False,True,1.0
+J142855,3.29 micron,0.3125,False,True,0.5035726174999999
+J142855,3.53 micron,1.0,False,True,0.97069881475
+J142855,gas lines,0.0,False,True,1.0
+J142855,young group,0.22,False,True,
+J142855,silicate,0.0,False,True,0.99745009236
+J053842,galaxy,0.935,True,True,1.0
+J053842,chance,0.0,False,True,0.9696141891949511
+J053842,"H alpha, catalogue",0.35,False,True,0.21620340999999998
+J053842,"H alpha, prism",0.5,False,True,1.0
+J053842,calcium,,False,True,
+J053842,3.29 micron,0.8125,True,True,0.85290345275
+J053842,3.53 micron,1.0,False,True,1.0
+J053842,gas lines,0.0,False,False,0.0
+J053842,young group,0.0,False,True,
+J053842,silicate,0.0,False,True,0.99929880383
+J092122,galaxy,,False,False,
+J092122,chance,1.0,True,True,0.983609463726532
+J092122,"H alpha, catalogue",0.35,False,True,0.739463678
+J092122,"H alpha, prism",0.5,False,True,1.0
+J092122,calcium,,False,True,
+J092122,3.29 micron,0.625,False,True,0.5350738875000001
+J092122,3.53 micron,1.0,False,True,0.8184109515
+J092122,gas lines,1.0,True,True,0.814076641
+J092122,young group,0.0,False,True,
+J092122,silicate,0.0,False,True,0.9972719143433333
+J165542,galaxy,,False,False,
+J165542,chance,0.0,False,True,0.36390733829877076
+J165542,"H alpha, catalogue",0.35,False,True,0.537789158
+J165542,"H alpha, prism",0.6,False,True,0.539238576
+J165542,calcium,,False,True,
+J165542,3.29 micron,0.875,True,True,0.73173852
+J165542,3.53 micron,1.0,False,True,0.9267263235000001
+J165542,gas lines,1.0,True,True,0.7827344685
+J165542,young group,,False,True,
+J165542,silicate,0.0,False,True,1.0
+J064429,galaxy,,False,False,
+J064429,chance,0.0,False,True,0.8672253700283769
+J064429,"H alpha, catalogue",0.15,False,True,1.0
+J064429,"H alpha, prism",0.6,False,True,0.8700829008
+J064429,calcium,,False,True,
+J064429,3.29 micron,0.9375,True,True,0.92836846375
+J064429,3.53 micron,1.0,False,True,0.94795783
+J064429,gas lines,1.0,True,True,0.5453875175
+J064429,young group,0.0,False,True,
+J064429,silicate,0.0,False,True,0.9979666607466666
+J211953,galaxy,,False,False,
+J211953,chance,0.0,False,True,0.7765433056324976
+J211953,"H alpha, catalogue",0.0,False,True,0.8154771754
+J211953,"H alpha, prism",0.0,False,True,1.0
+J211953,calcium,,False,True,
+J211953,3.29 micron,0.875,True,True,0.6099708025
+J211953,3.53 micron,1.0,False,True,0.5013443125
+J211953,gas lines,1.0,True,True,0.6317427925
+J211953,young group,0.07,False,True,
+J211953,silicate,0.0,False,True,1.0
+J073244,galaxy,,False,False,
+J073244,chance,1.0,True,True,0.9437668211952146
+J073244,"H alpha, catalogue",0.35,False,True,0.723351428
+J073244,"H alpha, prism",0.65,False,True,0.98250347196
+J073244,calcium,,False,True,
+J073244,3.29 micron,0.625,False,True,0.4418534975
+J073244,3.53 micron,1.0,False,True,0.8605628977499999
+J073244,gas lines,1.0,True,True,0.45075685750000005
+J073244,young group,,False,True,
+J073244,silicate,0.0,False,True,0.9994514089166666
+J081302,galaxy,,False,False,
+J081302,chance,0.0,False,True,0.08512651241762637
+J081302,"H alpha, catalogue",0.2,False,True,0.596569622
+J081302,"H alpha, prism",0.35,False,True,0.8676856414
+J081302,calcium,,False,True,
+J081302,3.29 micron,0.875,True,True,0.31192677999999996
+J081302,3.53 micron,1.0,False,True,0.71531018
+J081302,gas lines,1.0,True,True,0.4624407775
+J081302,young group,0.0,False,True,
+J081302,silicate,0.15,False,True,0.4133426800000001
+J175436,galaxy,,False,False,
+J175436,chance,1.0,True,True,1.0
+J175436,"H alpha, catalogue",0.0,False,True,1.0
+J175436,"H alpha, prism",0.15,False,True,0.769495338
+J175436,calcium,,False,True,
+J175436,3.29 micron,0.3125,False,True,0.97329904575
+J175436,3.53 micron,1.0,False,True,1.0
+J175436,gas lines,0.0,False,True,1.0
+J175436,young group,0.0,False,True,
+J175436,silicate,0.0,False,True,0.908194927
+J222457,galaxy,,False,False,
+J222457,chance,0.0,False,True,0.9813301229778743
+J222457,"H alpha, catalogue",0.05,False,True,0.8005758382
+J222457,"H alpha, prism",0.25,False,True,0.607589964
+J222457,calcium,0.75,False,False,0.0
+J222457,3.29 micron,0.5,False,True,0.742815325
+J222457,3.53 micron,1.0,False,True,1.0
+J222457,gas lines,0.0,False,True,0.69209506
+J222457,young group,1.0,True,True,
+J222457,silicate,0.0,False,True,0.9930783476333334
+J053411,galaxy,,False,False,
+J053411,chance,0.0,False,False,0.0
+J053411,"H alpha, catalogue",0.3,False,True,1.0
+J053411,"H alpha, prism",0.4,False,True,1.0
+J053411,calcium,,False,True,
+J053411,3.29 micron,0.8125,True,True,0.976768635925
+J053411,3.53 micron,1.0,False,True,1.0
+J053411,gas lines,0.0,False,True,1.0
+J053411,young group,0.0,False,True,
+J053411,silicate,0.25,False,True,0.43693709999999997
+J102100,galaxy,,False,False,
+J102100,chance,1.0,True,True,0.9731082926404974
+J102100,"H alpha, catalogue",0.0,False,True,0.578578966
+J102100,"H alpha, prism",0.35,False,True,0.04167555200000006
+J102100,calcium,,False,True,
+J102100,3.29 micron,0.4375,False,True,0.5652973800000001
+J102100,3.53 micron,1.0,False,True,1.0
+J102100,gas lines,0.0,False,True,0.24484194000000004
+J102100,young group,0.0,False,True,
+J102100,silicate,0.0,False,True,0.9810885729666666
+J014713,galaxy,,False,False,
+J014713,chance,1.0,True,True,0.9636408919122228
+J014713,"H alpha, catalogue",0.05,False,True,0.8311781452
+J014713,"H alpha, prism",0.05,False,True,0.757572822
+J014713,calcium,,False,True,
+J014713,3.29 micron,0.75,False,True,0.9693660765
+J014713,3.53 micron,1.0,False,True,1.0
+J014713,gas lines,0.0,False,True,0.725569095
+J014713,young group,0.0,False,True,
+J014713,silicate,0.0,False,True,0.9985670651933334
+J074132,galaxy,0.5,False,True,1.0
+J074132,chance,0.0,False,True,0.4837002900472208
+J074132,"H alpha, catalogue",0.3,False,True,0.0
+J074132,"H alpha, prism",0.45,False,True,0.200858616
+J074132,calcium,,False,True,
+J074132,3.29 micron,0.625,False,True,0.7051414125
+J074132,3.53 micron,1.0,False,True,0.95563242275
+J074132,gas lines,0.0,False,True,0.0
+J074132,young group,0.0,False,True,
+J074132,silicate,0.0,False,True,0.8646529516666667
+J025411,galaxy,,False,False,
+J025411,chance,0.0,False,True,0.6432547907901772
+J025411,"H alpha, catalogue",0.35,False,True,0.9397395406
+J025411,"H alpha, prism",0.4,False,True,0.748706104
+J025411,calcium,0.0,False,True,0.9117492316
+J025411,3.29 micron,0.75,False,True,1.0
+J025411,3.53 micron,1.0,False,True,0.9518512335
+J025411,gas lines,1.0,True,True,1.0
+J025411,young group,,False,True,
+J025411,silicate,0.0,False,True,0.9995261652966667
+J005619,galaxy,,False,False,
+J005619,chance,0.0,False,True,0.9833690632745133
+J005619,"H alpha, catalogue",0.35,False,True,0.327000732
+J005619,"H alpha, prism",0.7,False,True,1.0
+J005619,calcium,0.75,False,True,0.8893400006
+J005619,3.29 micron,0.3125,False,True,0.9282830205
+J005619,3.53 micron,1.0,False,True,0.9444912295
+J005619,gas lines,0.0,False,True,0.7363603175
+J005619,young group,1.0,True,True,
+J005619,silicate,0.0,False,True,0.845551336
+J215013,galaxy,,False,False,
+J215013,chance,1.0,True,True,0.9841316304853543
+J215013,"H alpha, catalogue",0.35,False,True,0.752665524
+J215013,"H alpha, prism",0.15,False,True,0.677178714
+J215013,calcium,0.75,False,True,0.9755576978
+J215013,3.29 micron,0.625,False,True,0.90712939
+J215013,3.53 micron,1.0,False,True,0.93846494325
+J215013,gas lines,0.0,False,True,0.9022653780000001
+J215013,young group,,False,True,
+J215013,silicate,0.0,False,True,0.9866566980333333
+J053643,galaxy,,False,False,
+J053643,chance,0.0,False,True,0.9145611768931825
+J053643,"H alpha, catalogue",0.15,False,True,0.8489286944000001
+J053643,"H alpha, prism",0.65,False,True,0.657196618
+J053643,calcium,0.5,False,True,0.448353094
+J053643,3.29 micron,0.75,False,True,1.0
+J053643,3.53 micron,1.0,False,True,0.8935382709999999
+J053643,gas lines,0.0,False,True,0.920014214
+J053643,young group,1.0,True,True,
+J053643,silicate,0.0,False,True,0.8870877503333333
+J232249,galaxy,0.695,False,True,1.0
+J232249,chance,0.0,False,False,0.0
+J232249,"H alpha, catalogue",0.35,False,True,0.02131020600000011
+J232249,"H alpha, prism",0.65,False,True,0.0
+J232249,calcium,,False,True,
+J232249,3.29 micron,0.625,False,True,0.24528323249999995
+J232249,3.53 micron,1.0,False,True,0.5874257625
+J232249,gas lines,0.0,False,True,0.2309952275
+J232249,young group,0.0,False,True,
+J232249,silicate,0.0,False,True,0.9918429869333333
+J150746,galaxy,,False,False,
+J150746,chance,0.0,False,True,0.3824808490841176
+J150746,"H alpha, catalogue",0.35,False,True,0.826148951
+J150746,"H alpha, prism",0.4,False,True,1.0
+J150746,calcium,,False,True,
+J150746,3.29 micron,0.875,True,True,0.139223635
+J150746,3.53 micron,1.0,False,True,0.78370556
+J150746,gas lines,0.0,False,True,0.9992161981025
+J150746,young group,0.0,False,True,
+J150746,silicate,0.0,False,True,0.9969270382366666
+J200552,galaxy,,False,False,
+J200552,chance,0.0,False,True,0.5764222124950618
+J200552,"H alpha, catalogue",0.35,False,True,0.0
+J200552,"H alpha, prism",0.35,False,True,0.9206437072
+J200552,calcium,,False,True,
+J200552,3.29 micron,0.625,False,True,0.6028155975
+J200552,3.53 micron,1.0,False,True,1.0
+J200552,gas lines,0.0,False,True,0.7047437125
+J200552,young group,0.0,False,True,
+J200552,silicate,0.0,False,True,0.99882728341
+J121703,galaxy,,False,False,
+J121703,chance,0.0,False,True,0.06643888820595079
+J121703,"H alpha, catalogue",0.35,False,True,0.35706695
+J121703,"H alpha, prism",0.6,False,True,0.65876115
+J121703,calcium,,False,True,
+J121703,3.29 micron,0.625,False,True,1.0
+J121703,3.53 micron,1.0,False,True,1.0
+J121703,gas lines,0.0,False,True,0.825363676
+J121703,young group,0.0,False,True,
+J121703,silicate,0.2,False,True,0.794843263
+J074552,galaxy,,False,False,
+J074552,chance,0.0,False,True,0.05501314909840016
+J074552,"H alpha, catalogue",0.3,False,True,1.0
+J074552,"H alpha, prism",0.45,False,True,0.599752194
+J074552,calcium,,False,True,
+J074552,3.29 micron,0.625,False,True,0.317128105
+J074552,3.53 micron,1.0,False,True,1.0
+J074552,gas lines,0.0,False,True,0.82654254675
+J074552,young group,0.0,False,True,
+J074552,silicate,0.0,False,True,1.0
+J032745,galaxy,,False,False,
+J032745,chance,0.0,False,True,0.7416987828193091
+J032745,"H alpha, catalogue",0.35,False,True,0.24630581799999995
+J032745,"H alpha, prism",0.4,False,True,0.9179138104
+J032745,calcium,,False,True,
+J032745,3.29 micron,0.3125,False,True,0.96481953575
+J032745,3.53 micron,1.0,False,True,1.0
+J032745,gas lines,0.0,False,True,0.60510506
+J032745,young group,,False,True,
+J032745,silicate,0.0,False,True,0.9984447770233333
+J121720,galaxy,,False,False,
+J121720,chance,0.0,False,True,0.7394974708492781
+J121720,"H alpha, catalogue",0.1,False,True,0.524526656
+J121720,"H alpha, prism",0.45,False,True,0.693387082
+J121720,calcium,,False,True,
+J121720,3.29 micron,0.625,False,True,0.837987709
+J121720,3.53 micron,1.0,False,True,0.9933283084
+J121720,gas lines,0.0,False,True,0.6336805925
+J121720,young group,0.0,False,True,
+J121720,silicate,0.0,False,True,1.0
+J093128,galaxy,,False,False,
+J093128,chance,0.0,False,True,0.8941113905254051
+J093128,"H alpha, catalogue",0.35,False,True,0.08591882399999995
+J093128,"H alpha, prism",0.45,False,True,1.0
+J093128,calcium,,False,True,
+J093128,3.29 micron,0.3125,False,True,0.8202692675000001
+J093128,3.53 micron,1.0,False,True,0.9824527443
+J093128,gas lines,0.0,False,True,1.0
+J093128,young group,0.0,False,True,
+J093128,silicate,0.0,False,True,0.9964119245
+J212031,galaxy,,False,False,
+J212031,chance,0.0,False,True,0.9330884396402276
+J212031,"H alpha, catalogue",0.0,False,True,0.649183508
+J212031,"H alpha, prism",0.0,False,True,1.0
+J212031,calcium,,False,True,
+J212031,3.29 micron,0.75,False,True,0.92315569025
+J212031,3.53 micron,1.0,False,True,0.90028845025
+J212031,gas lines,0.0,False,True,0.894705423
+J212031,young group,0.0,False,True,
+J212031,silicate,0.0,False,True,1.0
+J054659,galaxy,,False,False,
+J054659,chance,0.0,False,True,0.9726175591834791
+J054659,"H alpha, catalogue",0.25,False,True,0.657305104
+J054659,"H alpha, prism",0.4,False,True,0.8268967526
+J054659,calcium,,False,True,
+J054659,3.29 micron,0.4375,False,True,0.25391998000000005
+J054659,3.53 micron,1.0,False,True,0.8802936935
+J054659,gas lines,0.0,False,True,0.968777501
+J054659,young group,0.0,False,True,
+J054659,silicate,0.0,False,True,0.9994106656433334
+J033348,galaxy,0.885,True,True,1.0
+J033348,chance,1.0,True,True,0.7305475646635625
+J033348,"H alpha, catalogue",0.35,False,True,0.8883675534
+J033348,"H alpha, prism",0.7,False,True,0.8164163742
+J033348,calcium,0.75,False,True,1.0
+J033348,3.29 micron,1.0,True,True,0.88616823
+J033348,3.53 micron,1.0,False,True,0.973653562
+J033348,gas lines,1.0,True,True,1.0
+J033348,young group,1.0,True,True,
+J033348,silicate,0.05,False,True,0.33407263666666664
+J165502,galaxy,0.895,True,True,1.0
+J165502,chance,0.0,False,True,0.6036940700682585
+J165502,"H alpha, catalogue",0.35,False,True,0.99361057764
+J165502,"H alpha, prism",0.7,False,True,0.787225916
+J165502,calcium,0.75,False,True,0.608021178
+J165502,3.29 micron,0.875,True,True,0.76325405
+J165502,3.53 micron,1.0,False,True,0.8235881887500001
+J165502,gas lines,1.0,True,True,0.9987540675925
+J165502,young group,1.0,True,True,
+J165502,silicate,0.0,False,True,0.9393700746666667
+J055753,galaxy,,False,False,
+J055753,chance,1.0,True,True,1.0
+J055753,"H alpha, catalogue",0.35,False,True,0.0
+J055753,"H alpha, prism",0.7,False,False,0.06117249999999996
+J055753,calcium,,False,True,
+J055753,3.29 micron,0.3125,False,True,0.20052841
+J055753,3.53 micron,1.0,False,True,0.87421901375
+J055753,gas lines,0.0,False,True,0.96510989875
+J055753,young group,1.0,True,False,
+J055753,silicate,0.45,False,False,0.0
+J073954,galaxy,,False,False,
+J073954,chance,0.0,False,False,0.0
+J073954,"H alpha, catalogue",0.35,False,True,1.0
+J073954,"H alpha, prism",0.35,False,True,1.0
+J073954,calcium,,False,True,
+J073954,3.29 micron,0.75,False,False,0.0
+J073954,3.53 micron,1.0,False,True,0.16517546500000002
+J073954,gas lines,1.0,True,True,0.95669878775
+J073954,young group,0.0,False,True,
+J073954,silicate,0.0,False,True,0.9973856949166666
+J161332,galaxy,,False,False,
+J161332,chance,0.0,False,True,0.6695862963685255
+J161332,"H alpha, catalogue",0.35,False,True,1.0
+J161332,"H alpha, prism",0.5,False,True,1.0
+J161332,calcium,,False,True,
+J161332,3.29 micron,0.625,False,False,0.0
+J161332,3.53 micron,1.0,False,True,0.0
+J161332,gas lines,0.0,False,True,0.6682335925
+J161332,young group,0.0,False,True,
+J161332,silicate,0.0,False,True,0.9960588605666667
+E26,galaxy,,False,True,1.0
+E26,chance,1.0,True,True,0.912082244884712
+E26,"H alpha, catalogue",0.35,False,True,0.5683476780000001
+E26,"H alpha, prism",0.7,False,True,0.680114734
+E26,calcium,0.75,False,True,0.205011288
+E26,3.29 micron,1.0,True,True,1.0
+E26,3.53 micron,1.0,False,True,0.950556862
+E26,gas lines,1.0,True,True,0.9003985105
+E26,young group,1.0,True,True,
+E26,silicate,0.4,False,False,0.0
+J1213,galaxy,,False,True,1.0
+J1213,chance,1.0,True,True,0.9667816322138744
+J1213,"H alpha, catalogue",0.35,False,True,0.699529682
+J1213,"H alpha, prism",0.7,False,True,0.652408206
+J1213,calcium,0.75,False,True,0.76543882
+J1213,3.29 micron,0.875,True,True,1.0
+J1213,3.53 micron,1.0,False,True,1.0
+J1213,gas lines,1.0,True,True,0.8657842570000001
+J1213,young group,1.0,True,True,
+J1213,silicate,0.0,False,True,0.8910497463333333
+J0325,galaxy,,False,True,1.0
+J0325,chance,1.0,True,True,0.9978176240969066
+J0325,"H alpha, catalogue",0.35,False,True,1.0
+J0325,"H alpha, prism",0.7,False,True,1.0
+J0325,calcium,0.75,False,True,1.0
+J0325,3.29 micron,1.0,True,True,0.904332543
+J0325,3.53 micron,1.0,False,True,1.0
+J0325,gas lines,1.0,True,True,0.773226784
+J0325,young group,1.0,True,True,
+J0325,silicate,0.25,False,True,0.05147243999999995
+J2301,galaxy,,False,True,1.0
+J2301,chance,,False,False,
+J2301,"H alpha, catalogue",0.3,False,True,1.0
+J2301,"H alpha, prism",0.7,False,True,0.921977802
+J2301,calcium,0.75,False,True,0.16051814400000008
+J2301,3.29 micron,1.0,True,True,1.0
+J2301,3.53 micron,1.0,False,True,0.83695054875
+J2301,gas lines,1.0,True,True,0.21549560749999996
+J2301,young group,1.0,True,True,
+J2301,silicate,0.3,False,True,0.04036843999999995
+J0439,galaxy,,False,False,0.0
+J0439,chance,,False,False,
+J0439,"H alpha, catalogue",0.35,False,True,0.8018603046
+J0439,"H alpha, prism",0.7,False,True,1.0
+J0439,calcium,0.75,False,True,1.0
+J0439,3.29 micron,1.0,True,True,0.985947384525
+J0439,3.53 micron,1.0,False,True,0.93806284025
+J0439,gas lines,1.0,True,True,0.969897024
+J0439,young group,1.0,True,True,
+J0439,silicate,0.2,False,False,0.0
+E25,galaxy,,False,True,1.0
+E25,chance,0.0,False,False,0.0
+E25,"H alpha, catalogue",0.35,False,True,0.8624593812
+E25,"H alpha, prism",0.7,False,True,0.764669396
+E25,calcium,0.75,False,True,0.555042238
+E25,3.29 micron,1.0,True,True,1.0
+E25,3.53 micron,1.0,False,True,1.0
+E25,gas lines,1.0,True,True,0.9086791545
+E25,young group,1.0,True,True,
+E25,silicate,0.0,False,True,0.825430372
+J0223,galaxy,,False,False,0.0
+J0223,chance,1.0,True,True,0.8827459817841444
+J0223,"H alpha, catalogue",0.35,False,True,1.0
+J0223,"H alpha, prism",0.7,False,True,0.8899355172
+J0223,calcium,0.75,False,True,0.9451152618
+J0223,3.29 micron,0.9375,True,True,0.96657891975
+J0223,3.53 micron,1.0,False,True,0.8943487225
+J0223,gas lines,1.0,True,True,0.6965418325
+J0223,young group,1.0,True,True,
+J0223,silicate,0.15,False,True,0.06795918999999995
+E5,galaxy,,False,True,1.0
+E5,chance,0.0,False,False,0.0
+E5,"H alpha, catalogue",0.35,False,True,1.0
+E5,"H alpha, prism",0.45,False,True,0.751688124
+E5,calcium,,False,True,
+E5,3.29 micron,0.875,True,True,0.7213058800000001
+E5,3.53 micron,1.0,False,True,1.0
+E5,gas lines,1.0,True,True,0.6787643225
+E5,young group,1.0,True,True,
+E5,silicate,0.0,False,True,0.9989888972033333
+E18,galaxy,,False,True,1.0
+E18,chance,1.0,True,True,0.9731367850514385
+E18,"H alpha, catalogue",0.35,False,True,0.32259238200000007
+E18,"H alpha, prism",0.7,False,True,0.706637826
+E18,calcium,0.5,False,True,0.796316124
+E18,3.29 micron,0.5625,False,True,1.0
+E18,3.53 micron,1.0,False,True,1.0
+E18,gas lines,1.0,True,True,0.5170844475
+E18,young group,1.0,True,True,
+E18,silicate,0.0,False,True,0.8097173643333333
+E9,galaxy,,False,True,1.0
+E9,chance,0.0,False,False,0.0
+E9,"H alpha, catalogue",0.35,False,True,1.0
+E9,"H alpha, prism",0.6,False,True,1.0
+E9,calcium,0.0,False,True,0.99387048154
+E9,3.29 micron,0.9375,True,True,0.2071571725
+E9,3.53 micron,1.0,False,True,0.82547409875
+E9,gas lines,1.0,True,True,0.79822857225
+E9,young group,0.8,True,True,
+E9,silicate,0.0,False,True,0.9745437435333333
+E11,galaxy,,False,True,1.0
+E11,chance,0.0,False,False,0.0
+E11,"H alpha, catalogue",0.35,False,True,1.0
+E11,"H alpha, prism",0.6,False,True,1.0
+E11,calcium,0.5,False,True,0.8890582748
+E11,3.29 micron,0.875,True,True,1.0
+E11,3.53 micron,1.0,False,True,1.0
+E11,gas lines,1.0,True,True,0.15042848249999996
+E11,young group,0.86,True,True,
+E11,silicate,0.0,False,True,0.965988987
+E17,galaxy,,False,False,0.0
+E17,chance,1.0,True,True,1.0
+E17,"H alpha, catalogue",0.35,False,True,0.9687929612
+E17,"H alpha, prism",0.7,False,True,0.807905958
+E17,calcium,0.75,False,True,0.29524087600000004
+E17,3.29 micron,1.0,True,True,1.0
+E17,3.53 micron,1.0,False,True,1.0
+E17,gas lines,1.0,True,False,0.0
+E17,young group,1.0,True,True,
+E17,silicate,0.45,False,False,0.0
+E19,galaxy,,False,True,1.0
+E19,chance,0.0,False,False,0.0
+E19,"H alpha, catalogue",0.3,False,True,1.0
+E19,"H alpha, prism",0.45,False,True,0.8610502582
+E19,calcium,,False,True,
+E19,3.29 micron,0.8125,True,True,1.0
+E19,3.53 micron,1.0,False,True,1.0
+E19,gas lines,0.0,False,True,1.0
+E19,young group,1.0,True,True,
+E19,silicate,0.0,False,True,0.9723146588
+E10,galaxy,,False,True,1.0
+E10,chance,0.0,False,False,0.0
+E10,"H alpha, catalogue",0.35,False,True,0.9312781456
+E10,"H alpha, prism",0.6,False,True,0.672944108
+E10,calcium,,False,True,
+E10,3.29 micron,0.875,True,True,1.0
+E10,3.53 micron,1.0,False,True,1.0
+E10,gas lines,0.0,False,True,0.81219183075
+E10,young group,1.0,True,True,
+E10,silicate,0.0,False,True,0.7962466503333333
+E14,galaxy,,False,True,1.0
+E14,chance,0.0,False,False,0.0
+E14,"H alpha, catalogue",0.35,False,True,0.769097292
+E14,"H alpha, prism",0.4,False,True,0.767115978
+E14,calcium,,False,True,
+E14,3.29 micron,0.875,True,True,1.0
+E14,3.53 micron,1.0,False,True,1.0
+E14,gas lines,0.0,False,True,0.54410324
+E14,young group,1.0,True,True,
+E14,silicate,0.0,False,True,0.8956433666666667
+E0,galaxy,,False,True,1.0
+E0,chance,,False,False,
+E0,"H alpha, catalogue",0.35,False,True,1.0
+E0,"H alpha, prism",0.7,False,True,0.9132965824
+E0,calcium,0.5,False,True,1.0
+E0,3.29 micron,1.0,True,True,1.0
+E0,3.53 micron,1.0,False,True,1.0
+E0,gas lines,1.0,True,True,1.0
+E0,young group,1.0,True,True,
+E0,silicate,0.0,False,False,0.0
+E22,galaxy,,False,True,1.0
+E22,chance,,False,False,
+E22,"H alpha, catalogue",0.35,False,True,1.0
+E22,"H alpha, prism",0.35,False,True,0.726822626
+E22,calcium,,False,True,
+E22,3.29 micron,0.75,False,True,1.0
+E22,3.53 micron,1.0,False,True,1.0
+E22,gas lines,1.0,True,True,0.920748067
+E22,young group,1.0,True,True,
+E22,silicate,0.0,False,True,0.9656412763333333
+E30,galaxy,,False,True,1.0
+E30,chance,,False,False,
+E30,"H alpha, catalogue",0.35,False,True,1.0
+E30,"H alpha, prism",0.7,False,True,0.8319411976
+E30,calcium,0.5,False,True,1.0
+E30,3.29 micron,0.875,True,True,0.7162395975
+E30,3.53 micron,1.0,False,True,1.0
+E30,gas lines,1.0,True,True,0.8470948765
+E30,young group,1.0,True,True,
+E30,silicate,0.0,False,True,1.0
+J0638,galaxy,,False,True,1.0
+J0638,chance,0.0,False,False,0.0
+J0638,"H alpha, catalogue",0.35,False,True,1.0
+J0638,"H alpha, prism",0.7,False,True,1.0
+J0638,calcium,0.75,False,True,1.0
+J0638,3.29 micron,0.9375,True,True,1.0
+J0638,3.53 micron,1.0,False,True,0.7248428375
+J0638,gas lines,1.0,True,True,0.664647275
+J0638,young group,,False,True,
+J0638,silicate,0.0,False,True,0.6109323966666667
+E27,galaxy,,False,True,1.0
+E27,chance,0.0,False,False,0.0
+E27,"H alpha, catalogue",0.35,False,True,0.787089916
+E27,"H alpha, prism",0.65,False,True,0.572043438
+E27,calcium,0.5,False,True,0.7404122559999999
+E27,3.29 micron,0.875,True,True,0.9007187155
+E27,3.53 micron,1.0,False,True,0.7746430685
+E27,gas lines,1.0,True,True,0.6458227825
+E27,young group,1.0,True,True,
+E27,silicate,0.0,False,True,0.9036751433333333
+E15,galaxy,,False,False,
+E15,chance,0.0,False,False,0.0
+E15,"H alpha, catalogue",0.35,False,True,0.773782854
+E15,"H alpha, prism",0.4,False,True,0.777656374
+E15,calcium,,False,True,
+E15,3.29 micron,0.875,True,True,1.0
+E15,3.53 micron,1.0,False,True,1.0
+E15,gas lines,1.0,True,True,0.5978479225
+E15,young group,1.0,True,True,
+E15,silicate,0.0,False,True,0.99852580486
+J1044,galaxy,,False,True,1.0
+J1044,chance,,False,False,
+J1044,"H alpha, catalogue",0.35,False,True,1.0
+J1044,"H alpha, prism",0.7,False,True,1.0
+J1044,calcium,0.75,False,True,0.8313223476
+J1044,3.29 micron,0.4375,False,True,1.0
+J1044,3.53 micron,1.0,False,True,1.0
+J1044,gas lines,0.0,False,True,0.5854479475000001
+J1044,young group,,False,True,
+J1044,silicate,0.25,False,True,0.22934683666666666
+E1,galaxy,,False,True,1.0
+E1,chance,,False,False,
+E1,"H alpha, catalogue",0.35,False,True,0.76019538
+E1,"H alpha, prism",0.45,False,True,0.71059915
+E1,calcium,,False,True,
+E1,3.29 micron,0.75,False,True,1.0
+E1,3.53 micron,1.0,False,True,1.0
+E1,gas lines,0.0,False,True,0.909754186
+E1,young group,1.0,True,True,
+E1,silicate,0.0,False,True,0.9765936289
+E24,galaxy,,False,True,1.0
+E24,chance,,False,False,
+E24,"H alpha, catalogue",0.3,False,True,1.0
+E24,"H alpha, prism",0.3,False,True,1.0
+E24,calcium,,False,True,
+E24,3.29 micron,0.6875,False,True,0.1332055525
+E24,3.53 micron,1.0,False,True,0.915378579
+E24,gas lines,0.0,False,True,0.51234275
+E24,young group,1.0,True,True,
+E24,silicate,0.0,False,True,1.0
+E8,galaxy,,False,True,1.0
+E8,chance,,False,False,
+E8,"H alpha, catalogue",0.35,False,True,0.39645155
+E8,"H alpha, prism",0.4,False,True,0.46148609399999996
+E8,calcium,,False,True,
+E8,3.29 micron,0.4375,False,True,0.6641715349999999
+E8,3.53 micron,1.0,False,True,0.9109181065
+E8,gas lines,0.0,False,True,0.8090996575
+E8,young group,0.96,True,True,
+E8,silicate,0.0,False,True,1.0
+E21,galaxy,,False,False,
+E21,chance,0.0,False,False,0.0
+E21,"H alpha, catalogue",0.2,False,True,1.0
+E21,"H alpha, prism",0.65,False,True,0.99482234074
+E21,calcium,0.5,False,True,1.0
+E21,3.29 micron,0.8125,True,True,0.827826198
+E21,3.53 micron,1.0,False,True,0.83020939925
+E21,gas lines,0.0,False,True,0.750524361
+E21,young group,1.0,True,True,
+E21,silicate,0.0,False,True,0.9963174022
+E23,galaxy,,False,True,1.0
+E23,chance,,False,False,
+E23,"H alpha, catalogue",0.3,False,True,1.0
+E23,"H alpha, prism",0.4,False,True,0.8128273822000001
+E23,calcium,,False,True,
+E23,3.29 micron,0.875,True,True,1.0
+E23,3.53 micron,1.0,False,True,0.7111901899999999
+E23,gas lines,0.0,False,True,0.73965245
+E23,young group,1.0,True,True,
+E23,silicate,0.0,False,True,1.0
+J1503,galaxy,,False,True,1.0
+J1503,chance,0.0,False,False,0.0
+J1503,"H alpha, catalogue",0.35,False,True,0.9896989266
+J1503,"H alpha, prism",0.4,False,True,0.9128848654
+J1503,calcium,0.75,False,True,1.0
+J1503,3.29 micron,0.875,True,True,1.0
+J1503,3.53 micron,1.0,False,True,0.66722467
+J1503,gas lines,1.0,True,True,0.5325406175
+J1503,young group,,False,True,
+J1503,silicate,0.0,False,True,0.9985327585966667
+E6,galaxy,,False,True,1.0
+E6,chance,0.0,False,True,0.9746482128066682
+E6,"H alpha, catalogue",0.35,False,True,0.709217682
+E6,"H alpha, prism",0.7,False,True,1.0
+E6,calcium,0.25,False,True,0.9701995118
+E6,3.29 micron,0.9375,True,False,0.0
+E6,3.53 micron,1.0,False,True,0.5185767725
+E6,gas lines,1.0,True,True,1.0
+E6,young group,0.0,False,True,
+E6,silicate,0.0,False,True,0.9994298452733333
+E2,galaxy,,False,True,1.0
+E2,chance,,False,False,
+E2,"H alpha, catalogue",0.05,False,True,0.6980901939999999
+E2,"H alpha, prism",0.05,False,True,0.70554535
+E2,calcium,,False,True,
+E2,3.29 micron,0.5625,False,True,1.0
+E2,3.53 micron,1.0,False,True,1.0
+E2,gas lines,0.0,False,True,0.4385788275
+E2,young group,0.0,False,True,
+E2,silicate,0.0,False,True,0.94204776
+E4,galaxy,,False,True,1.0
+E4,chance,,False,False,
+E4,"H alpha, catalogue",0.25,False,True,1.0
+E4,"H alpha, prism",0.55,False,True,0.25565075000000004
+E4,calcium,,False,True,
+E4,3.29 micron,0.625,False,True,0.70870201
+E4,3.53 micron,1.0,False,True,0.96693832625
+E4,gas lines,0.0,False,True,0.85357326725
+E4,young group,0.3,False,True,
+E4,silicate,0.0,False,True,0.9920047656
+E3,galaxy,,False,False,
+E3,chance,0.0,False,False,0.0
+E3,"H alpha, catalogue",0.35,False,False,0.0
+E3,"H alpha, prism",0.4,False,False,0.0
+E3,calcium,,False,True,
+E3,3.29 micron,0.3125,False,True,0.886783699
+E3,3.53 micron,1.0,False,True,1.0
+E3,gas lines,0.0,False,True,0.6471654
+E3,young group,,False,True,
+E3,silicate,0.0,False,True,1.0
+E12,galaxy,,False,False,
+E12,chance,0.0,False,False,0.0
+E12,"H alpha, catalogue",0.05,False,True,0.293849826
+E12,"H alpha, prism",0.15,False,True,0.0
+E12,calcium,,False,True,
+E12,3.29 micron,0.625,False,True,0.7004828575
+E12,3.53 micron,1.0,False,True,0.9588345217500001
+E12,gas lines,0.0,False,True,0.5581630825
+E12,young group,1.0,True,False,
+E12,silicate,0.0,False,True,1.0
+E29,galaxy,,False,False,
+E29,chance,,False,False,
+E29,"H alpha, catalogue",,False,True,
+E29,"H alpha, prism",0.2,False,False,0.0
+E29,calcium,,False,True,
+E29,3.29 micron,0.625,False,True,1.0
+E29,3.53 micron,1.0,False,True,0.953455005
+E29,gas lines,0.0,False,True,0.3105702425
+E29,young group,0.77,False,True,
+E29,silicate,0.0,False,True,1.0
+F46,galaxy,,False,True,1.0
+F46,chance,,False,False,
+F46,"H alpha, catalogue",0.35,False,True,0.758486656
+F46,"H alpha, prism",0.7,False,True,1.0
+F46,calcium,0.75,False,True,0.8577776346
+F46,3.29 micron,1.0,True,True,1.0
+F46,3.53 micron,1.0,False,True,1.0
+F46,gas lines,1.0,True,True,1.0
+F46,young group,,False,True,
+F46,silicate,,False,True,1.0
+F06,galaxy,,False,True,1.0
+F06,chance,,False,False,
+F06,"H alpha, catalogue",0.35,False,True,0.9496899558
+F06,"H alpha, prism",0.4,False,True,0.879904484
+F06,calcium,0.5,False,True,0.8087175878
+F06,3.29 micron,0.9375,True,True,1.0
+F06,3.53 micron,1.0,False,True,0.9931859982
+F06,gas lines,1.0,True,True,1.0
+F06,young group,,False,True,
+F06,silicate,,False,True,1.0
+F36,galaxy,,False,True,1.0
+F36,chance,,False,False,
+F36,"H alpha, catalogue",0.35,False,True,1.0
+F36,"H alpha, prism",0.7,False,True,1.0
+F36,calcium,0.5,False,True,1.0
+F36,3.29 micron,0.875,True,True,1.0
+F36,3.53 micron,1.0,False,True,1.0
+F36,gas lines,1.0,True,True,0.97736612285
+F36,young group,,False,True,
+F36,silicate,,False,True,1.0
+F35,galaxy,,False,True,1.0
+F35,chance,,False,False,
+F35,"H alpha, catalogue",0.35,False,True,1.0
+F35,"H alpha, prism",0.7,False,True,1.0
+F35,calcium,0.5,False,True,1.0
+F35,3.29 micron,0.875,True,True,0.959681091
+F35,3.53 micron,1.0,False,True,0.90410443025
+F35,gas lines,1.0,True,True,0.9465198035
+F35,young group,,False,True,
+F35,silicate,,False,True,1.0
+F21,galaxy,,False,True,1.0
+F21,chance,,False,False,
+F21,"H alpha, catalogue",0.35,False,True,1.0
+F21,"H alpha, prism",0.4,False,True,0.9351150108
+F21,calcium,0.5,False,True,0.9078605208
+F21,3.29 micron,0.9375,True,True,1.0
+F21,3.53 micron,1.0,False,True,0.9822206129
+F21,gas lines,1.0,True,True,0.88244892825
+F21,young group,,False,True,
+F21,silicate,,False,True,0.999853123453
+F47,galaxy,,False,True,1.0
+F47,chance,,False,False,
+F47,"H alpha, catalogue",0.35,False,True,1.0
+F47,"H alpha, prism",0.7,False,True,1.0
+F47,calcium,0.75,False,True,1.0
+F47,3.29 micron,1.0,True,True,0.95695071575
+F47,3.53 micron,1.0,False,True,0.87672032175
+F47,gas lines,1.0,True,True,0.89930521425
+F47,young group,,False,True,
+F47,silicate,,False,True,1.0
+F10,galaxy,,False,True,1.0
+F10,chance,,False,False,
+F10,"H alpha, catalogue",0.35,False,True,0.9643004106
+F10,"H alpha, prism",0.7,False,True,1.0
+F10,calcium,0.75,False,True,1.0
+F10,3.29 micron,0.875,True,True,0.8515797577499999
+F10,3.53 micron,1.0,False,True,1.0
+F10,gas lines,1.0,True,True,0.93427628825
+F10,young group,,False,True,
+F10,silicate,,False,True,1.0
+F02,galaxy,,False,True,1.0
+F02,chance,,False,False,
+F02,"H alpha, catalogue",0.35,False,True,0.9631042532
+F02,"H alpha, prism",0.7,False,True,0.971770774
+F02,calcium,0.75,False,True,0.89133565
+F02,3.29 micron,0.9375,True,True,1.0
+F02,3.53 micron,1.0,False,True,0.96413825375
+F02,gas lines,1.0,True,True,0.85090390725
+F02,young group,,False,True,
+F02,silicate,,False,True,1.0
+F37,galaxy,,False,True,1.0
+F37,chance,,False,False,
+F37,"H alpha, catalogue",0.35,False,True,1.0
+F37,"H alpha, prism",0.7,False,True,1.0
+F37,calcium,0.75,False,True,1.0
+F37,3.29 micron,1.0,True,True,0.93323501825
+F37,3.53 micron,1.0,False,True,0.89141224675
+F37,gas lines,1.0,True,True,0.8077508305
+F37,young group,,False,True,
+F37,silicate,,False,True,1.0
+F14,galaxy,,False,True,1.0
+F14,chance,,False,False,
+F14,"H alpha, catalogue",0.35,False,True,1.0
+F14,"H alpha, prism",0.7,False,True,0.77902539
+F14,calcium,0.75,False,True,1.0
+F14,3.29 micron,1.0,True,True,0.88222918275
+F14,3.53 micron,1.0,False,True,0.92691367875
+F14,gas lines,1.0,True,True,0.79716680525
+F14,young group,,False,True,
+F14,silicate,,False,True,1.0
+F25,galaxy,,False,True,1.0
+F25,chance,,False,False,
+F25,"H alpha, catalogue",0.35,False,True,1.0
+F25,"H alpha, prism",0.7,False,True,0.905118469
+F25,calcium,0.75,False,True,1.0
+F25,3.29 micron,0.9375,True,True,0.79592169025
+F25,3.53 micron,1.0,False,True,1.0
+F25,gas lines,1.0,True,True,0.87974835825
+F25,young group,,False,True,
+F25,silicate,,False,True,1.0
+F24,galaxy,,False,True,1.0
+F24,chance,,False,False,
+F24,"H alpha, catalogue",0.35,False,True,0.8222121526
+F24,"H alpha, prism",0.15,False,True,0.41108611399999995
+F24,calcium,0.75,False,True,0.15824528400000004
+F24,3.29 micron,0.875,True,True,0.78559909725
+F24,3.53 micron,1.0,False,True,0.9643684055
+F24,gas lines,1.0,True,True,1.0
+F24,young group,,False,True,
+F24,silicate,,False,True,0.9988024208566667
+F07,galaxy,,False,True,1.0
+F07,chance,,False,False,
+F07,"H alpha, catalogue",0.35,False,True,1.0
+F07,"H alpha, prism",0.7,False,True,1.0
+F07,calcium,0.75,False,True,1.0
+F07,3.29 micron,0.875,True,True,0.7599599715
+F07,3.53 micron,1.0,False,True,1.0
+F07,gas lines,1.0,True,True,0.83440362025
+F07,young group,,False,True,
+F07,silicate,,False,True,1.0
+F26,galaxy,,False,True,1.0
+F26,chance,,False,False,
+F26,"H alpha, catalogue",0.35,False,True,0.732404002
+F26,"H alpha, prism",0.7,False,True,0.866086649
+F26,calcium,0.75,False,True,1.0
+F26,3.29 micron,1.0,True,True,1.0
+F26,3.53 micron,1.0,False,True,1.0
+F26,gas lines,1.0,True,True,0.7565821105
+F26,young group,,False,True,
+F26,silicate,,False,True,1.0
+F38,galaxy,,False,True,1.0
+F38,chance,,False,False,
+F38,"H alpha, catalogue",0.35,False,True,0.923230636
+F38,"H alpha, prism",0.7,False,True,1.0
+F38,calcium,0.75,False,True,0.894675042
+F38,3.29 micron,1.0,True,True,1.0
+F38,3.53 micron,1.0,False,True,1.0
+F38,gas lines,1.0,True,True,0.75108861575
+F38,young group,,False,True,
+F38,silicate,,False,True,1.0
+F08,galaxy,,False,True,1.0
+F08,chance,,False,False,
+F08,"H alpha, catalogue",0.35,False,True,1.0
+F08,"H alpha, prism",0.15,False,True,0.49999456600000003
+F08,calcium,0.75,False,True,0.799670438
+F08,3.29 micron,0.875,True,True,1.0
+F08,3.53 micron,1.0,False,True,0.94277009675
+F08,gas lines,1.0,True,True,0.7235491675
+F08,young group,,False,True,
+F08,silicate,,False,True,1.0
+F49,galaxy,,False,True,1.0
+F49,chance,,False,False,
+F49,"H alpha, catalogue",0.35,False,True,1.0
+F49,"H alpha, prism",0.45,False,True,1.0
+F49,calcium,0.25,False,True,1.0
+F49,3.29 micron,1.0,True,True,1.0
+F49,3.53 micron,1.0,False,True,1.0
+F49,gas lines,1.0,True,True,0.7023994
+F49,young group,,False,True,
+F49,silicate,,False,True,1.0
+F41,galaxy,,False,True,1.0
+F41,chance,,False,False,
+F41,"H alpha, catalogue",0.35,False,True,0.762051302
+F41,"H alpha, prism",0.4,False,True,0.9797366308
+F41,calcium,0.5,False,True,1.0
+F41,3.29 micron,0.9375,True,True,1.0
+F41,3.53 micron,1.0,False,True,0.85131139625
+F41,gas lines,1.0,True,True,0.68934652
+F41,young group,,False,True,
+F41,silicate,,False,True,1.0
+F28,galaxy,,False,True,1.0
+F28,chance,,False,False,
+F28,"H alpha, catalogue",0.35,False,True,0.99152452444
+F28,"H alpha, prism",0.7,False,True,0.78287149
+F28,calcium,0.75,False,True,0.901943452
+F28,3.29 micron,1.0,True,True,1.0
+F28,3.53 micron,1.0,False,True,0.9648111512499999
+F28,gas lines,1.0,True,True,0.6724082475
+F28,young group,,False,True,
+F28,silicate,,False,True,1.0
+F48,galaxy,,False,True,1.0
+F48,chance,,False,False,
+F48,"H alpha, catalogue",0.35,False,True,1.0
+F48,"H alpha, prism",0.7,False,True,0.9101918254
+F48,calcium,0.75,False,True,0.9581108796
+F48,3.29 micron,0.8125,True,True,1.0
+F48,3.53 micron,1.0,False,True,1.0
+F48,gas lines,1.0,True,True,0.6615687275
+F48,young group,,False,True,
+F48,silicate,,False,True,1.0
+F04,galaxy,,False,True,1.0
+F04,chance,,False,False,
+F04,"H alpha, catalogue",0.35,False,True,0.8982547506
+F04,"H alpha, prism",0.7,False,True,0.978624643
+F04,calcium,0.75,False,True,1.0
+F04,3.29 micron,1.0,True,True,0.658625255
+F04,3.53 micron,1.0,False,True,0.98311529065
+F04,gas lines,1.0,True,True,0.826628196
+F04,young group,,False,True,
+F04,silicate,,False,True,1.0
+F27,galaxy,,False,True,1.0
+F27,chance,,False,False,
+F27,"H alpha, catalogue",0.35,False,True,1.0
+F27,"H alpha, prism",0.7,False,True,0.8722612428000001
+F27,calcium,0.5,False,True,0.8383230777999999
+F27,3.29 micron,0.875,True,True,0.8704353407500001
+F27,3.53 micron,1.0,False,True,0.821679956
+F27,gas lines,1.0,True,True,0.6485777349999999
+F27,young group,,False,True,
+F27,silicate,,False,True,1.0
+F33,galaxy,,False,True,1.0
+F33,chance,,False,False,
+F33,"H alpha, catalogue",0.35,False,True,1.0
+F33,"H alpha, prism",0.7,False,True,0.872005982
+F33,calcium,0.75,False,True,1.0
+F33,3.29 micron,1.0,True,True,0.7970380727499999
+F33,3.53 micron,1.0,False,True,1.0
+F33,gas lines,1.0,True,True,0.64381959
+F33,young group,,False,True,
+F33,silicate,,False,True,1.0
+F15,galaxy,,False,True,1.0
+F15,chance,,False,False,
+F15,"H alpha, catalogue",0.35,False,True,0.761599714
+F15,"H alpha, prism",0.7,False,True,0.9081431618
+F15,calcium,0.75,False,True,1.0
+F15,3.29 micron,0.9375,True,True,0.78915012225
+F15,3.53 micron,1.0,False,True,1.0
+F15,gas lines,1.0,True,True,0.6273944775
+F15,young group,,False,True,
+F15,silicate,,False,True,0.9839477292
+F19,galaxy,,False,True,1.0
+F19,chance,,False,False,
+F19,"H alpha, catalogue",0.35,False,True,0.9042511592
+F19,"H alpha, prism",0.15,False,True,0.8064329646
+F19,calcium,0.5,False,True,0.9412627202
+F19,3.29 micron,1.0,True,True,1.0
+F19,3.53 micron,1.0,False,True,1.0
+F19,gas lines,1.0,True,True,0.6249715575
+F19,young group,,False,True,
+F19,silicate,,False,True,1.0
+F12,galaxy,,False,True,0.6666666666666667
+F12,chance,,False,False,
+F12,"H alpha, catalogue",0.35,False,True,0.505029898
+F12,"H alpha, prism",0.45,False,True,0.9670178206
+F12,calcium,0.75,False,False,0.0
+F12,3.29 micron,0.875,True,True,0.55519278
+F12,3.53 micron,1.0,False,True,1.0
+F12,gas lines,1.0,True,True,0.95526299875
+F12,young group,,False,True,
+F12,silicate,,False,True,1.0
+F16,galaxy,,False,True,1.0
+F16,chance,,False,False,
+F16,"H alpha, catalogue",0.35,False,True,0.10535443200000005
+F16,"H alpha, prism",0.4,False,True,1.0
+F16,calcium,0.5,False,True,0.722107758
+F16,3.29 micron,1.0,True,True,0.90926075175
+F16,3.53 micron,1.0,False,True,1.0
+F16,gas lines,1.0,True,True,0.4931710425
+F16,young group,,False,True,
+F16,silicate,,False,True,0.8810275173333333
+F45,galaxy,,False,True,1.0
+F45,chance,,False,False,
+F45,"H alpha, catalogue",0.35,False,True,0.8305168938
+F45,"H alpha, prism",0.7,False,True,0.715508694
+F45,calcium,0.75,False,True,1.0
+F45,3.29 micron,1.0,True,True,1.0
+F45,3.53 micron,1.0,False,True,1.0
+F45,gas lines,1.0,True,True,0.36793138000000003
+F45,young group,,False,True,
+F45,silicate,,False,True,1.0
+F11,galaxy,,False,True,1.0
+F11,chance,,False,False,
+F11,"H alpha, catalogue",0.35,False,True,0.9017453662
+F11,"H alpha, prism",0.7,False,True,1.0
+F11,calcium,0.5,False,True,1.0
+F11,3.29 micron,0.875,True,True,1.0
+F11,3.53 micron,1.0,False,True,1.0
+F11,gas lines,0.0,False,True,0.6142470425
+F11,young group,,False,True,
+F11,silicate,,False,True,1.0
+F42,galaxy,,False,True,1.0
+F42,chance,,False,False,
+F42,"H alpha, catalogue",0.35,False,True,1.0
+F42,"H alpha, prism",0.4,False,True,0.8887115366
+F42,calcium,0.75,False,True,1.0
+F42,3.29 micron,0.75,False,True,1.0
+F42,3.53 micron,1.0,False,True,1.0
+F42,gas lines,1.0,True,True,1.0
+F42,young group,,False,True,
+F42,silicate,,False,True,0.9948233360333333
+F50,galaxy,,False,True,1.0
+F50,chance,,False,False,
+F50,"H alpha, catalogue",0.35,False,True,1.0
+F50,"H alpha, prism",0.6,False,True,1.0
+F50,calcium,0.5,False,True,1.0
+F50,3.29 micron,0.9375,True,True,1.0
+F50,3.53 micron,1.0,False,True,1.0
+F50,gas lines,0.0,False,True,0.7398788224999999
+F50,young group,,False,True,
+F50,silicate,,False,True,1.0
+F09,galaxy,,False,True,1.0
+F09,chance,,False,False,
+F09,"H alpha, catalogue",0.35,False,True,1.0
+F09,"H alpha, prism",0.5,False,True,0.775544892
+F09,calcium,0.5,False,True,1.0
+F09,3.29 micron,0.875,True,True,1.0
+F09,3.53 micron,1.0,False,True,0.95000406925
+F09,gas lines,0.0,False,True,1.0
+F09,young group,,False,True,
+F09,silicate,,False,True,1.0
+F03,galaxy,,False,True,1.0
+F03,chance,,False,False,
+F03,"H alpha, catalogue",0.35,False,True,1.0
+F03,"H alpha, prism",0.25,False,True,0.8147119564
+F03,calcium,0.5,False,True,1.0
+F03,3.29 micron,0.9375,True,True,0.94144267825
+F03,3.53 micron,1.0,False,True,1.0
+F03,gas lines,0.0,False,True,0.554851115
+F03,young group,,False,True,
+F03,silicate,,False,True,1.0
+F29,galaxy,,False,True,1.0
+F29,chance,,False,False,
+F29,"H alpha, catalogue",0.35,False,True,1.0
+F29,"H alpha, prism",0.45,False,True,0.8201124263999999
+F29,calcium,0.25,False,True,1.0
+F29,3.29 micron,0.9375,True,True,1.0
+F29,3.53 micron,1.0,False,True,0.936146718
+F29,gas lines,0.0,False,True,0.5857224575
+F29,young group,,False,True,
+F29,silicate,,False,True,1.0
+F44,galaxy,,False,True,1.0
+F44,chance,,False,False,
+F44,"H alpha, catalogue",0.35,False,True,0.8450617708
+F44,"H alpha, prism",0.6,False,True,0.9194295646
+F44,calcium,0.5,False,True,1.0
+F44,3.29 micron,0.875,True,True,0.91236761725
+F44,3.53 micron,1.0,False,True,1.0
+F44,gas lines,0.0,False,True,0.8131720435
+F44,young group,,False,True,
+F44,silicate,,False,True,1.0
+F13,galaxy,,False,True,1.0
+F13,chance,,False,False,
+F13,"H alpha, catalogue",0.35,False,True,0.932200242
+F13,"H alpha, prism",0.7,False,True,1.0
+F13,calcium,0.5,False,True,1.0
+F13,3.29 micron,0.9375,True,True,0.9029366759999999
+F13,3.53 micron,1.0,False,True,1.0
+F13,gas lines,0.0,False,True,0.6911919
+F13,young group,,False,True,
+F13,silicate,,False,True,0.9746376385666666
+F20,galaxy,,False,True,1.0
+F20,chance,,False,False,
+F20,"H alpha, catalogue",0.35,False,True,0.9511170112
+F20,"H alpha, prism",0.7,False,True,0.754833214
+F20,calcium,0.75,False,True,0.650868326
+F20,3.29 micron,0.8125,True,True,0.89084931725
+F20,3.53 micron,1.0,False,True,1.0
+F20,gas lines,0.0,False,True,0.7499456975000001
+F20,young group,,False,True,
+F20,silicate,,False,True,1.0
+F17,galaxy,,False,True,1.0
+F17,chance,,False,False,
+F17,"H alpha, catalogue",0.35,False,True,1.0
+F17,"H alpha, prism",0.4,False,True,0.756670568
+F17,calcium,,False,True,
+F17,3.29 micron,0.875,True,True,0.8408449517500001
+F17,3.53 micron,1.0,False,True,1.0
+F17,gas lines,0.0,False,True,1.0
+F17,young group,,False,True,
+F17,silicate,,False,True,1.0
+F39,galaxy,,False,True,1.0
+F39,chance,,False,False,
+F39,"H alpha, catalogue",0.35,False,True,0.98558901586
+F39,"H alpha, prism",0.4,False,True,0.7748361340000001
+F39,calcium,0.5,False,True,1.0
+F39,3.29 micron,0.875,True,True,0.83219080325
+F39,3.53 micron,1.0,False,True,1.0
+F39,gas lines,0.0,False,True,0.65918802
+F39,young group,,False,True,
+F39,silicate,,False,True,1.0
+F34,galaxy,,False,True,1.0
+F34,chance,,False,False,
+F34,"H alpha, catalogue",0.35,False,True,0.755696784
+F34,"H alpha, prism",0.45,False,True,0.8682851154
+F34,calcium,0.5,False,True,1.0
+F34,3.29 micron,0.875,True,True,0.83189068525
+F34,3.53 micron,1.0,False,True,1.0
+F34,gas lines,0.0,False,True,0.73116442
+F34,young group,,False,True,
+F34,silicate,,False,True,1.0
+F05,galaxy,,False,True,1.0
+F05,chance,,False,False,
+F05,"H alpha, catalogue",0.35,False,True,0.867607698
+F05,"H alpha, prism",0.6,False,True,0.9755837032
+F05,calcium,0.5,False,True,1.0
+F05,3.29 micron,0.75,False,True,1.0
+F05,3.53 micron,1.0,False,True,0.86082249575
+F05,gas lines,1.0,True,True,0.83109803875
+F05,young group,,False,True,
+F05,silicate,,False,True,1.0
+F23,galaxy,,False,True,1.0
+F23,chance,,False,False,
+F23,"H alpha, catalogue",0.35,False,True,1.0
+F23,"H alpha, prism",0.6,False,True,1.0
+F23,calcium,0.5,False,True,1.0
+F23,3.29 micron,0.875,True,True,0.7182128975
+F23,3.53 micron,1.0,False,True,1.0
+F23,gas lines,0.0,False,True,0.801360692
+F23,young group,,False,True,
+F23,silicate,,False,True,0.959874905
+F40,galaxy,,False,True,1.0
+F40,chance,,False,False,
+F40,"H alpha, catalogue",0.35,False,True,1.0
+F40,"H alpha, prism",0.45,False,True,0.9121424656
+F40,calcium,0.5,False,True,0.930918511
+F40,3.29 micron,0.875,True,True,0.7023436224999999
+F40,3.53 micron,1.0,False,True,0.98374499675
+F40,gas lines,0.0,False,True,0.7417519075
+F40,young group,,False,True,
+F40,silicate,,False,True,1.0
+F30,galaxy,,False,True,1.0
+F30,chance,,False,False,
+F30,"H alpha, catalogue",0.35,False,True,0.98821489662
+F30,"H alpha, prism",0.45,False,True,0.9679472294
+F30,calcium,0.25,False,True,0.9479253816
+F30,3.29 micron,0.875,True,True,0.979027061775
+F30,3.53 micron,1.0,False,True,0.6501321725
+F30,gas lines,0.0,False,True,0.83779219725
+F30,young group,,False,True,
+F30,silicate,,False,True,0.9890991815
+F31,galaxy,,False,True,1.0
+F31,chance,,False,False,
+F31,"H alpha, catalogue",0.35,False,True,1.0
+F31,"H alpha, prism",0.6,False,True,0.8908562806
+F31,calcium,0.25,False,True,1.0
+F31,3.29 micron,0.875,True,True,0.54906907
+F31,3.53 micron,1.0,False,True,0.792467974
+F31,gas lines,0.0,False,True,0.8305420665000001
+F31,young group,,False,True,
+F31,silicate,,False,True,1.0
+F01,galaxy,,False,True,0.6666666666666667
+F01,chance,,False,False,
+F01,"H alpha, catalogue",0.35,False,True,1.0
+F01,"H alpha, prism",0.7,False,True,0.8711356396000001
+F01,calcium,0.75,False,True,1.0
+F01,3.29 micron,0.4375,False,True,0.9546206635
+F01,3.53 micron,1.0,False,True,1.0
+F01,gas lines,0.0,False,True,0.77368576375
+F01,young group,,False,True,
+F01,silicate,,False,True,1.0
+F43,galaxy,,False,True,1.0
+F43,chance,,False,False,
+F43,"H alpha, catalogue",0.35,False,True,1.0
+F43,"H alpha, prism",0.4,False,True,0.99517561252
+F43,calcium,0.5,False,True,1.0
+F43,3.29 micron,0.625,False,True,0.5144315425
+F43,3.53 micron,1.0,False,True,0.9238641025000001
+F43,gas lines,0.0,False,True,0.773275398
+F43,young group,,False,True,
+F43,silicate,,False,True,1.0
+F18,galaxy,,False,True,1.0
+F18,chance,,False,False,
+F18,"H alpha, catalogue",0.35,False,True,1.0
+F18,"H alpha, prism",0.7,False,True,1.0
+F18,calcium,0.75,False,True,1.0
+F18,3.29 micron,0.625,False,True,0.729128715
+F18,3.53 micron,1.0,False,True,0.836859235
+F18,gas lines,0.0,False,True,0.9494653035
+F18,young group,,False,True,
+F18,silicate,,False,True,1.0
+F22,galaxy,,False,True,1.0
+F22,chance,,False,False,
+F22,"H alpha, catalogue",0.35,False,True,1.0
+F22,"H alpha, prism",0.4,False,True,0.743565216
+F22,calcium,0.25,False,True,0.9685755314
+F22,3.29 micron,0.4375,False,True,1.0
+F22,3.53 micron,1.0,False,True,0.8209517755
+F22,gas lines,0.0,False,True,1.0
+F22,young group,,False,True,
+F22,silicate,,False,True,0.99881930694
+F32,galaxy,,False,True,1.0
+F32,chance,,False,False,
+F32,"H alpha, catalogue",0.35,False,True,0.672585536
+F32,"H alpha, prism",0.5,False,True,0.9325319982
+F32,calcium,0.5,False,True,1.0
+F32,3.29 micron,0.6875,False,True,1.0
+F32,3.53 micron,1.0,False,True,0.79259866025
+F32,gas lines,0.0,False,True,0.78121072725
+F32,young group,,False,True,
+F32,silicate,,False,True,1.0
+J045122,galaxy,0.825,True,True,1.0
+J045122,chance,0.0,False,False,0.0
+J045122,"H alpha, catalogue",0.3,False,True,1.0
+J045122,"H alpha, prism",0.7,False,True,0.905992852
+J045122,calcium,0.25,False,True,1.0
+J045122,3.29 micron,0.875,True,True,0.7448212675
+J045122,3.53 micron,1.0,False,True,1.0
+J045122,gas lines,1.0,True,True,1.0
+J045122,young group,1.0,True,True,
+J045122,silicate,0.0,False,True,0.9559093703333333
+J062758,galaxy,0.54,False,True,1.0
+J062758,chance,0.0,False,True,0.8325550439441594
+J062758,"H alpha, catalogue",0.35,False,True,0.22301295399999999
+J062758,"H alpha, prism",0.7,False,False,0.427138386
+J062758,calcium,0.25,False,True,0.454347532
+J062758,3.29 micron,0.25,False,True,0.88051757275
+J062758,3.53 micron,1.0,False,True,0.982442528375
+J062758,gas lines,0.0,False,True,0.62288146
+J062758,young group,0.1,False,True,
+J062758,silicate,0.0,False,True,0.9996643945666667
+J191959,galaxy,,False,False,
+J191959,chance,0.0,False,True,0.2809782082018498
+J191959,"H alpha, catalogue",0.0,False,True,0.9133894962
+J191959,"H alpha, prism",0.2,False,True,0.700079796
+J191959,calcium,0.5,False,False,0.0
+J191959,3.29 micron,0.875,True,True,0.63077268
+J191959,3.53 micron,1.0,False,True,1.0
+J191959,gas lines,1.0,True,True,0.7637769185000001
+J191959,young group,0.79,False,True,
+J191959,silicate,0.0,False,True,1.0
+J034840,galaxy,,False,False,
+J034840,chance,0.0,False,True,0.9742080724208381
+J034840,"H alpha, catalogue",0.05,False,True,0.9242154066
+J034840,"H alpha, prism",0.05,False,True,1.0
+J034840,calcium,,False,True,
+J034840,3.29 micron,0.5,False,True,0.78733075175
+J034840,3.53 micron,1.0,False,True,0.85757281225
+J034840,gas lines,1.0,True,True,0.538013065
+J034840,young group,0.0,False,True,
+J034840,silicate,0.0,False,True,1.0
+J201416,galaxy,,False,False,
+J201416,chance,0.0,False,True,0.1501140386080897
+J201416,"H alpha, catalogue",0.05,False,True,0.8466377476
+J201416,"H alpha, prism",0.1,False,True,0.761978326
+J201416,calcium,,False,True,
+J201416,3.29 micron,0.875,True,True,0.96463480325
+J201416,3.53 micron,1.0,False,True,1.0
+J201416,gas lines,1.0,True,True,0.5084353625
+J201416,young group,0.0,False,True,
+J201416,silicate,0.0,False,True,1.0
+J220430,galaxy,,False,False,
+J220430,chance,0.0,False,True,0.4811939831557672
+J220430,"H alpha, catalogue",0.0,False,True,0.863983547
+J220430,"H alpha, prism",0.05,False,True,0.8920898538
+J220430,calcium,,False,True,
+J220430,3.29 micron,0.875,True,True,0.93229796975
+J220430,3.53 micron,1.0,False,True,0.90396747675
+J220430,gas lines,1.0,True,True,0.41370129
+J220430,young group,0.0,False,True,
+J220430,silicate,0.0,False,True,0.9943601232333333
+J042846,galaxy,,False,False,
+J042846,chance,0.0,False,True,0.9606330895158625
+J042846,"H alpha, catalogue",0.25,False,True,0.7051346860000001
+J042846,"H alpha, prism",0.4,False,True,1.0
+J042846,calcium,,False,True,
+J042846,3.29 micron,0.625,False,True,0.8081024354999999
+J042846,3.53 micron,1.0,False,True,0.24580008249999996
+J042846,gas lines,1.0,True,True,0.321088685
+J042846,young group,0.0,False,True,
+J042846,silicate,0.0,False,True,1.0
+J172908,galaxy,,False,False,
+J172908,chance,0.0,False,True,0.03897914044456374
+J172908,"H alpha, catalogue",0.0,False,True,0.9625432654
+J172908,"H alpha, prism",0.1,False,True,0.9871978172
+J172908,calcium,,False,True,
+J172908,3.29 micron,0.625,False,True,1.0
+J172908,3.53 micron,1.0,False,True,0.90251660125
+J172908,gas lines,0.0,False,True,0.7331640150000001
+J172908,young group,0.0,False,True,
+J172908,silicate,0.0,False,True,1.0
+J201840,galaxy,,False,False,
+J201840,chance,0.0,False,True,0.3605563093661559
+J201840,"H alpha, catalogue",0.15,False,True,0.757113038
+J201840,"H alpha, prism",0.4,False,True,0.658325594
+J201840,calcium,,False,True,
+J201840,3.29 micron,0.3125,False,True,0.10017931999999996
+J201840,3.53 micron,1.0,False,True,0.7647299705
+J201840,gas lines,0.0,False,True,0.5798082275
+J201840,young group,0.0,False,True,
+J201840,silicate,0.0,False,True,0.9514392286666666
+J155252,galaxy,,False,False,
+J155252,chance,0.0,False,True,0.1390605309103018
+J155252,"H alpha, catalogue",0.05,False,True,0.681122392
+J155252,"H alpha, prism",0.7,False,True,0.8419255616
+J155252,calcium,,False,True,
+J155252,3.29 micron,0.5625,False,True,0.6975181675
+J155252,3.53 micron,1.0,False,True,1.0
+J155252,gas lines,0.0,False,True,0.55075875
+J155252,young group,0.0,False,True,
+J155252,silicate,0.0,False,True,1.0
+J213315,galaxy,,False,False,
+J213315,chance,0.0,False,True,0.04136213789903198
+J213315,"H alpha, catalogue",0.0,False,True,0.763149934
+J213315,"H alpha, prism",0.2,False,True,0.35969252799999996
+J213315,calcium,,False,True,
+J213315,3.29 micron,0.625,False,True,0.995790246
+J213315,3.53 micron,1.0,False,True,1.0
+J213315,gas lines,0.0,False,True,0.6603270450000001
+J213315,young group,0.99,True,True,
+J213315,silicate,0.0,False,True,0.9918363632333334
+J032136,galaxy,,False,False,
+J032136,chance,0.0,False,True,0.1583123944161663
+J032136,"H alpha, catalogue",0.05,False,True,0.634585394
+J032136,"H alpha, prism",0.4,False,True,0.5896356660000001
+J032136,calcium,,False,True,
+J032136,3.29 micron,0.25,False,True,0.9181295555
+J032136,3.53 micron,1.0,False,True,1.0
+J032136,gas lines,0.0,False,True,0.7555436317499999
+J032136,young group,0.0,False,True,
+J032136,silicate,0.0,False,True,1.0
+J031557,galaxy,,False,False,
+J031557,chance,0.0,False,True,0.9167359129880727
+J031557,"H alpha, catalogue",0.35,False,True,0.0
+J031557,"H alpha, prism",0.45,False,False,1.0
+J031557,calcium,,False,True,
+J031557,3.29 micron,0.625,False,True,0.43662468249999997
+J031557,3.53 micron,1.0,False,True,0.88676582775
+J031557,gas lines,1.0,True,True,0.62525948
+J031557,young group,0.0,False,False,
+J031557,silicate,0.0,False,True,0.9789980513333333
+J030656,galaxy,,False,False,
+J030656,chance,0.0,False,True,0.8468831246489616
+J030656,"H alpha, catalogue",0.25,False,True,0.56690441
+J030656,"H alpha, prism",0.4,False,True,0.9406100278
+J030656,calcium,,False,True,
+J030656,3.29 micron,0.625,False,True,0.03306588499999996
+J030656,3.53 micron,1.0,False,True,0.94779529575
+J030656,gas lines,0.0,False,True,0.170047485
+J030656,young group,0.0,False,True,
+J030656,silicate,0.0,False,True,0.9993332283766667
+J163011,galaxy,,False,False,
+J163011,chance,0.0,False,True,0.8489122680587351
+J163011,"H alpha, catalogue",0.3,False,True,1.0
+J163011,"H alpha, prism",0.7,False,True,1.0
+J163011,calcium,,False,True,
+J163011,3.29 micron,0.3125,False,True,0.76219763675
+J163011,3.53 micron,1.0,False,True,0.6883046749999999
+J163011,gas lines,0.0,False,True,0.5457064325000001
+J163011,young group,0.0,False,True,
+J163011,silicate,0.0,False,True,0.99872733646
+J042637,galaxy,,False,False,
+J042637,chance,0.0,False,True,0.8851645228887771
+J042637,"H alpha, catalogue",0.05,False,True,0.8694396924000001
+J042637,"H alpha, prism",0.65,False,True,0.480663406
+J042637,calcium,0.25,False,True,0.767402118
+J042637,3.29 micron,0.75,False,True,0.5235385275
+J042637,3.53 micron,1.0,False,True,0.47420675999999995
+J042637,gas lines,0.0,False,True,0.858806622
+J042637,young group,0.0,False,True,
+J042637,silicate,0.0,False,True,1.0
+J173933,galaxy,,False,False,
+J173933,chance,0.0,False,True,0.38044034805666505
+J173933,"H alpha, catalogue",0.35,False,True,0.30364438800000004
+J173933,"H alpha, prism",0.8,True,False,0.0
+J173933,calcium,0.5,False,True,0.792196212
+J173933,3.29 micron,0.625,False,True,0.7861221094999999
+J173933,3.53 micron,1.0,False,True,0.933782841
+J173933,gas lines,0.0,False,True,0.84055028525
+J173933,young group,1.0,True,True,
+J173933,silicate,0.0,False,True,0.9999109762333334
+J040852,galaxy,,False,False,
+J040852,chance,0.0,False,True,0.9451208099375116
+J040852,"H alpha, catalogue",0.35,False,True,0.648748068
+J040852,"H alpha, prism",0.7,False,True,1.0
+J040852,calcium,,False,True,
+J040852,3.29 micron,0.25,False,True,0.724477145
+J040852,3.53 micron,1.0,False,True,1.0
+J040852,gas lines,0.0,False,True,0.8254057505
+J040852,young group,0.3,False,False,
+J040852,silicate,0.0,False,True,0.9816014447333333
+J153044,galaxy,,False,False,
+J153044,chance,0.0,False,True,0.5706707657706281
+J153044,"H alpha, catalogue",,False,True,
+J153044,"H alpha, prism",0.25,False,True,0.704326502
+J153044,calcium,,False,True,
+J153044,3.29 micron,0.625,False,True,0.7243103725
+J153044,3.53 micron,1.0,False,True,1.0
+J153044,gas lines,0.0,False,True,0.7070368874999999
+J153044,young group,0.28,False,False,
+J153044,silicate,0.0,False,True,1.0
+J214655,galaxy,0.87,True,True,1.0
+J214655,chance,0.0,False,True,0.23469389874800028
+J214655,"H alpha, catalogue",0.35,False,True,0.0026397259999999534
+J214655,"H alpha, prism",0.75,False,False,0.6869472839999999
+J214655,calcium,0.75,False,True,0.24533501400000002
+J214655,3.29 micron,0.75,False,True,0.5882360425
+J214655,3.53 micron,1.0,False,True,0.8911685735
+J214655,gas lines,1.0,True,True,0.367166725
+J214655,young group,1.0,True,True,
+J214655,silicate,0.0,False,True,0.9854404873
+J033155,galaxy,,False,False,
+J033155,chance,0.0,False,True,0.8418945211857323
+J033155,"H alpha, catalogue",0.05,False,True,0.910524101
+J033155,"H alpha, prism",0.6,False,True,0.8139255808
+J033155,calcium,0.25,False,True,0.44290975
+J033155,3.29 micron,0.875,True,True,0.8543440262499999
+J033155,3.53 micron,1.0,False,True,0.984267620375
+J033155,gas lines,1.0,True,True,0.303155135
+J033155,young group,0.0,False,True,
+J033155,silicate,0.0,False,True,0.9983578973266667
+J024011,galaxy,0.765,False,True,1.0
+J024011,chance,0.0,False,True,0.46474550996022634
+J024011,"H alpha, catalogue",0.25,False,True,0.463458692
+J024011,"H alpha, prism",0.45,False,True,0.8742557611999999
+J024011,calcium,,False,True,
+J024011,3.29 micron,0.625,False,True,0.32238959
+J024011,3.53 micron,1.0,False,True,1.0
+J024011,gas lines,0.0,False,True,0.6105388975
+J024011,young group,0.0,False,True,
+J024011,silicate,0.0,False,True,0.9999680175642667
+J043036,galaxy,,False,False,
+J043036,chance,0.0,False,True,0.3426718668352269
+J043036,"H alpha, catalogue",0.1,False,True,0.4912754020000001
+J043036,"H alpha, prism",0.7,False,True,0.32811260600000003
+J043036,calcium,,False,True,
+J043036,3.29 micron,0.625,False,True,1.0
+J043036,3.53 micron,1.0,False,True,1.0
+J043036,gas lines,0.0,False,True,0.93844105175
+J043036,young group,0.68,False,True,
+J043036,silicate,0.0,False,True,0.99924669221
+J054123,galaxy,0.865,True,True,1.0
+J054123,chance,1.0,True,True,1.0
+J054123,"H alpha, catalogue",0.35,False,True,1.0
+J054123,"H alpha, prism",0.7,False,True,1.0
+J054123,calcium,0.75,False,True,0.69285129
+J054123,3.29 micron,1.0,True,True,1.0
+J054123,3.53 micron,1.0,False,True,1.0
+J054123,gas lines,1.0,True,True,0.6389019149999999
+J054123,young group,1.0,True,True,
+J054123,silicate,0.25,False,False,0.0
