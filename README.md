@@ -53,6 +53,10 @@ python -m dysonatlas.reproduce                 # repeat all results and figures
 
 The look-up takes a name or a *Gaia* DR4 number and knows all 26,064 tested stars.
 
+## Acknowledgements
+
+Dyson Atlas was supported by a research grant from [Emergent Ventures](https://www.mercatus.org/emergent-ventures).
+
 ## Citation
 
 Please cite the paper, *Dyson Atlas I. A search for partial Dyson spheres among 48 million Gaia DR4 stars* (S. Torlakcik, in preparation), and the surveys behind the data. [`CITATION.cff`](CITATION.cff) has the reference.
