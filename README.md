@@ -15,6 +15,8 @@
 
 A Dyson sphere would absorb starlight and give it off again as infrared waste heat. Dyson Atlas looks for that heat around stars from *Gaia* DR4 with *WISE*, 2MASS and SPHEREx. This repository holds the candidates, the measurements and the code of the first paper.
 
+**Contact:** `torlakciksahin@gmail.com`
+
 <p align="center"><img src="docs/j060604.png" width="760" alt="Infrared excess of J060604 from 2010 to 2026 with a period of 671 days"></p>
 
 <p align="center"><sub>J060604.54−583447.4, an old star whose infrared excess has varied threefold every 671 days for 16 years. It remains unexplained.</sub></p>
